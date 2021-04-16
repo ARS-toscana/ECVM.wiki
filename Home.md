@@ -8,4 +8,4 @@ This is a script that complies with the ConcePTION data pipeline recommendations
 3. [Structure of the script](https://github.com/ARS-toscana/ECVM/wiki/Structure-of-the-script)
 4. [Actions in each step](https://github.com/ARS-toscana/ECVM/wiki/Actions-in-each-step)
 5. [Parameters](https://github.com/ARS-toscana/ECVM/wiki/Parameters)
-6. [How to run this script](https://github.com/ARS-toscana/ECVM/wiki/How-to-run-this-sample-script)
+6. [How to run this script](https://github.com/ARS-toscana/ECVM/wiki/How-to-run-this-script)
