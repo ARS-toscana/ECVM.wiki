@@ -258,6 +258,19 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 
 ## D4_descriptive_dataset_age_studystart
 
+Descriptive of age at January 1, 2020, from all the D3 study_population.
+
+|     Name          |     Description                                                                                                 |     Format/Vocabulary                    |     Comments    |
+|-------------------|-----------------------------------------------------------------------------------------------------------------|------------------------------------------|-----------------|
+|     Datasource    |                                                                                                                 |     ARS     BIFAP     CPRD     PHARMO    |                 |
+|     Followup      |     Person days   of follow-up summed across all subjects in the study population   (study_exit-study_entry)    |     numeric                              |                 |
+|     Age_P25       |     Age at   January 1, 2020, 25th percentile of distribution                                                   |     Numeric (in   years), no decimals    |                 |
+|     Age_P50       |     Age at   January 1, 2020, 50th percentile of distribution                                                   |     Numeric (in   years), 2 decimals     |                 |
+|     Age_p75       |     Age at   January 1, 2020, 75th percentile of distribution                                                   |     Numeric (in   years), 2 decimals     |                 |
+|     Age_mean      |     Age at   January 1, 2020, mean of distribution                                                              |     Numeric (in   years), 2 decimals     |                 |
+|     Age_min       |     Age at   January 1, 2020, minimum of distribution                                                           |     Numeric (in   years), 2 decimals     |                 |
+|     Age_max       |     Age at   January 1, 2020, maximum of distribution                                                           |     Numeric (in   years), 2 decimals     |                 |
+
 <br>
 <br>
 <br>
@@ -268,6 +281,19 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 
 ## D4_descriptive_dataset_ageband_studystart
 
+Counts of age bands at study entry date, for the D3_study population.
+
+|     Name           |     Description             |     Format/Vocabulary                    |     Comments    |
+|--------------------|-----------------------------|------------------------------------------|-----------------|
+|     Datasource     |                             |     ARS     BIFAP     CPRD     PHARMO    |                 |
+|     AgeCat_019     |     Number of   subjects    |     integer                              |                 |
+|     AgeCat_2029    |     Number of   subjects    |     integer                              |                 |
+|     AgeCat_3039    |     Number of   subjects    |     integer                              |                 |
+|     AgeCat_4049    |     Number of   subjects    |     integer                              |                 |
+|     AgeCat_5059    |     Number of   subjects    |     integer                              |                 |
+|     AgeCat_6069    |     Number of   subjects    |     integer                              |                 |
+|     AgeCat_7079    |     Number of   subjects    |     integer                              |                 |
+|     Agecat_80+     |     Number of   subjects    |     integer                              |                 |
 
 <br>
 <br>
@@ -279,6 +305,14 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 
 ## D4_descriptive_dataset_sex_studystart
 
+Counts of age bands at study entry date, for the D3_study population.
+
+|     Name          |     Description             |     Format/Vocabulary                    |     Comments    |
+|-------------------|-----------------------------|------------------------------------------|-----------------|
+|     Datasource    |                             |     ARS <br> BIFAP <br> CPRD <br> PHARMO    |                 |
+|     Sex_male      |     Number of   subjects    |     integer                              |                 |
+|     Sex_female    |     Number of   subjects    |     integer                              |                 |
+
 <br>
 <br>
 <br>
@@ -288,6 +322,17 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 <br>
 
 ## D4_descriptive_dataset_covariate_studystart
+
+Occurrences of covariates at study entry date, in the D3_study population.
+
+For each COVARIATE at 1/1/2020 in D3_study population.
+
+|     Name                  |     Description                                            |     Format/Vocabulary                    |     Comments     |
+|---------------------------|------------------------------------------------------------|------------------------------------------|------------------|
+|     Datasource            |                                                            |     ARS <br> BIFAP <br> CPRD <br> PHARMO    |                  |
+|     risk_factor           |     CV Cancer CLD HIV CKD Diabetes Obesity Sicklecell ;    |     integer                              |     Sum   yes    |
+|     immunosuppressants    |     proxy   drug prior to date_vax1                        |     integer                              |     Sum   yes    |
+
 
 <br>
 <br>
@@ -299,5 +344,21 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 
 ## D4_followup_fromstudystart
 
+From D3_study_population.
 
-
+|     Name                |     Description                                                                   |     Format/Vocabulary                    |     Comments                                                                                                                |
+|-------------------------|-----------------------------------------------------------------------------------|------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+|     Datasource          |                                                                                   |     ARS     BIFAP     CPRD     PHARMO    |                                                                                                                             |
+|     Followup_males      |     Follow_up days for males                                                      |     Numeric                              |     Days between End_fup_study-Start_fup_study for males                                                                    |
+|     Followup_females    |     Follow_up days for females                                                    |     Numeric                              |     Days between End_fup_study-Start_fup_study   for females                                                                |
+|     Followup_total      |     Follow_up days total population                                               |     Numeric                              |     Days between End_fup_study-Start_fup_study                                                                              |
+|     Followup_0119       |     Follow_up days population 0-19 years of age at   January 1st  2020            |     Numeric                              |     Days between End_fup_study-Start_fup_study for age 0-19                                                                 |
+|     Followup_2029       |     Follow_up days population 20-29 years of age at   January 1st  2020           |     Numeric                              |     Days between End_fup_study-Start_fup_study for age 20-29                                                                |
+|     Followup_3039       |     Follow_up days population 30-39 years of age at   January 1st  2020           |     Numeric                              |     Days between End_fup_study-Start_fup_study for age 30-39                                                                |
+|     Followup_4049       |     Follow_up days population 40-49 years of age at   January 1st  2020           |     Numeric                              |     Days between End_fup_study-Start_fup_study for age 40-49                                                                |
+|     Followup_5059       |     Follow_up days population 50-59 years of age at   January 1st  2020           |     Numeric                              |     Days between End_fup_study-Start_fup_study for age 50-59                                                                |
+|     Followup_6069       |     Follow_up days population 60-69 years of age at   January 1st  2020           |     Numeric                              |     Days between End_fup_study-Start_fup_study for age 60-69                                                                |
+|     Followup_7079       |     Follow_up days population 70-79 years of age at   January 1st  2020           |     Numeric                              |     Days between End_fup_study-Start_fup_study for age 70-79                                                                |
+|     Followup_80         |     Follow_up days population 80 years of age and older   at January 1st  2020    |     Numeric                              |     Days between End_fup_study-Start_fup_study for age 80 and older                                                         |
+|     Followup_2020       |     Follow_up days population all ages in 2020                                    |     Numeric                              |     Days between 31-12-2020- Start_fup_study for   End_fup_study>1-1-2021     Or otherwise End_fup_study-Start_fup_study    |
+|     Followup_2021       |     Follow_up days population all ages in 2020                                    |     Numeric                              |     Days between End_fup_study=01-01-2021 for end_fup_study >1-1-2021                                                       |
