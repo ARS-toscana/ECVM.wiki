@@ -6,6 +6,21 @@ This page described the data models of such datasets. Datasets are divided into 
 * [functional datasets](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-Model#functional_list): mostly D3 datasets
 
 ## <a name="export_list"></a> Datasets to be exported
+<ul>
+<li> <a href="#t1">DOSES_BIRTHCOHORTS</a></li>
+<li> <a href="#t2">DOSES_RISKFACTORS</a></li>
+<li> <a href="#t3">COVERAGE_BIRTHCOHORTS</a></li>
+<li> <a href="#t4">COVERAGE_RISKFACTORS</a></li>
+<li> <a href="#t5">RISK_BIRTHCOHORTS_CALENDARTIME</a></li>
+<li> <a href="#t6">RISK_RISKFACTORS_TIMESINCEVACCINATION</a></li>
+<li> <a href="#t7">RISK_BIRTHCOHORTS_TIMESINCEVACCINATION </a></li>
+<li> <a href="#t8">RISK_RISKFACTORS_CALENDARTIME</a></li>
+<li> <a href="#t9">BENEFIT_BIRTHCOHORTS_CALENDARTIME</a></li>
+<li> <a href="#t10">BENEFIT_RISKFACTORS_CALENDARTIME</a></li>
+<li> <a href="#t11">BENEFIT_BIRTHCOHORTS_TIMESINCEVACCINATION</a></li>
+<li> <a href="#t12">BENEFIT_RISKFACTORS_TIMESINCEVACCINATION</a></li>
+</ul>
+
 
 ## <a name="#main_list"></a> Main datasets
 <br>
@@ -61,6 +76,200 @@ This page described the data models of such datasets. Datasets are divided into 
 </ul>
 
 ## <a name="functional_list"></a> Functional datasets
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br>
+<br>
+<br>
+<a name="t1"></a><hr />
+<br>
+<br>
+<br>
+
+### DOSES_BIRTHCOHORTS
+
+
+
+
+<br>
+<br>
+<br>
+<a name="t2"></a><hr />
+<br>
+<br>
+<br>
+
+### DOSES_RISKFACTORS
+
+
+
+
+<br>
+<br>
+<br>
+<a name="t3"></a><hr />
+<br>
+<br>
+<br>
+
+### COVERAGE_BIRTHCOHORTS
+
+
+
+
+<br>
+<br>
+<br>
+<a name="t4"></a><hr />
+<br>
+<br>
+<br>
+
+### COVERAGE_RISKFACTORS
+
+
+
+
+<br>
+<br>
+<br>
+<a name="t5"></a><hr />
+<br>
+<br>
+<br>
+
+### RISK_BIRTHCOHORTS_CALENDARTIME
+
+
+
+
+<br>
+<br>
+<br>
+<a name="t6"></a><hr />
+<br>
+<br>
+<br>
+
+### RISK_RISKFACTORS_TIMESINCEVACCINATION
+
+
+
+
+<br>
+<br>
+<br>
+<a name="t7"></a><hr />
+<br>
+<br>
+<br>
+
+### RISK_BIRTHCOHORTS_TIMESINCEVACCINATION 
+
+
+
+
+<br>
+<br>
+<br>
+<a name="t8"></a><hr />
+<br>
+<br>
+<br>
+
+### RISK_RISKFACTORS_CALENDARTIME
+
+
+
+
+<br>
+<br>
+<br>
+<a name="t9"></a><hr />
+<br>
+<br>
+<br>
+
+### BENEFIT_BIRTHCOHORTS_CALENDARTIME
+
+
+
+
+<br>
+<br>
+<br>
+<a name="t10"></a><hr />
+<br>
+<br>
+<br>
+
+### BENEFIT_RISKFACTORS_CALENDARTIME
+
+
+
+
+<br>
+<br>
+<br>
+<a name="t11"></a><hr />
+<br>
+<br>
+<br>
+
+### BENEFIT_BIRTHCOHORTS_TIMESINCEVACCINATION
+
+
+
+
+<br>
+<br>
+<br>
+<a name="t12"></a><hr />
+<br>
+<br>
+<br>
+
+### BENEFIT_RISKFACTORS_TIMESINCEVACCINATION
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
