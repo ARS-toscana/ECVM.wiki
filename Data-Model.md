@@ -15,7 +15,12 @@ This page described the data models of such datasets. Datasets are divided into 
 <li> <a href="#D3_study_population">D3_study_population<I></a></li>
 <li> <a href="#D3_vaccin_cohort">D3_vaccin_cohort<I></a></li>
 <li> <a href="#D3_vaxweeks">D3_vaxweeks<I></a></li>
-
+<li> data model for Flowchart: 
+   <ul>
+     <li> <a href="#D3_PERSONS_with_basic_exclusion_criteria ">D3_PERSONS_with_basic_exclusion_criteria </li>
+     <li> <a href="#Flowchart_basic_exclusion_criteria ">Flowchart_basic_exclusion_criteria </li>
+     <li> <a href="#D3_source_population_exclusion_criteria ">D3_source_population_exclusion_criteria </li>
+     <li> <a href="#Flowchart_exclusion_criteria ">Flowchart_exclusion_criteria </li>
 
 </ul>
 
