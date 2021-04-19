@@ -420,8 +420,8 @@ Counts of age bands at study_entry_date, for the D3_Vaccin_cohort.
 
 |     Name           |     Description                                              |     Format/Vocabulary                                         |     Comments    |
 |--------------------|--------------------------------------------------------------|---------------------------------------------------------------|-----------------|
-|     Datasource     |                                                              |     ARS     BIFAP     CPRD     PHARMO                         |                 |
-|     Type_vax1      |     Type vaccine   dose 1                                    |     Pfizer     Moderna     AstraZeneca     Janssen     UNK    |                 |
+|     Datasource     |                                                              |     ARS <br> BIFAP <br> CPRD <br> PHARMO                         |                 |
+|     Type_vax1      |     Type vaccine   dose 1                                    |     Pfizer <br> Moderna <br> AstraZeneca <br> Janssen <br> UNK    |                 |
 |     AgeCat_019     |     Number of   subjects start vaccination age_vax1 0-19     |     Integer                                                   |                 |
 |     AgeCat_2029    |     Number of   subjects start vaccination age_vax1 20-29    |     Integer                                                   |                 |
 |     AgeCat_3039    |     Number of   subjects start vaccination age_vax1 30-39    |     Integer                                                   |                 |
@@ -483,7 +483,31 @@ Occurrences of covariates at start vaccination, FROM D3_vaccin_cohort.
 
 D3_vaccin_cohort.
 
-
+|     Name                |     Description                                                                   |     Format/Vocabulary                    |     Comments                                            |
+|-------------------------|-----------------------------------------------------------------------------------|------------------------------------------|---------------------------------------------------------|
+|     Datasource          |                                                                                   |     ARS     BIFAP     CPRD     PHARMO    |                                                         |
+|     Followup_males      |     Follow_up   days for males from date_vax1 to vax2                             |     Numeric                              |     Days between date_vax2-date_vax1   for males        |
+|     Followup_males      |     Follow_up days for males from date_vax2                                       |                                          |     Days from vax2                                      |
+|     Followup_females    |     Follow_up   days for females from date_vax1 to vax2                           |     Numeric                              |     Days between date_vax2-date_vax1   for females      |
+|     Followup_females    |     Follow_up days   for females from date_vax2                                   |     Numeric                              |     Days from vax2                                      |
+|     Followup_total      |     Follow_up   days total population from date_vax1 to vax2                      |     Numeric                              |     Days between date_vax2-date_vax1                    |
+|     Followup_total      |     Follow_up   days total population from   date_vax2                            |     Numeric                              |     Days from vax2                                      |
+|     Followup_0119       |     Follow_up days population 0-19 years of age at   January 1st  2020            |     Numeric                              |     Days between date_vax2-date_vax1 age 0-19           |
+|     Followup_2029       |     Follow_up days population 20-29 years of age at   January 1st  2020           |     Numeric                              |     Days between date_vax2-date_vax1 age 20-29          |
+|     Followup_3039       |     Follow_up days population 30-39 years of age at   January 1st  2020           |     Numeric                              |     Days between date_vax2-date_vax1age 30-39           |
+|     Followup_4049       |     Follow_up days population 40-49 years of age at   January 1st  2020           |     Numeric                              |     Days between date_vax2-date_vax1age 40-49           |
+|     Followup_5059       |     Follow_up days population 50-59 years of age at   January 1st  2020           |     Numeric                              |     Days between date_vax2-date_vax1 age 50-59          |
+|     Followup_6069       |     Follow_up days population 60-69 years of age at   January 1st  2020           |     Numeric                              |     Days between date_vax2-date_vax1 age 60-69          |
+|     Followup_7079       |     Follow_up days population 70-79 years of age at   January 1st  2020           |     Numeric                              |     Days between date_vax2-date_vax1age 70-79           |
+|     Followup_80         |     Follow_up days population 80 years of age and older   at January 1st  2020    |     Numeric                              |     Days between date_vax2-date_vax1age 80 and older    |
+|     Followup_0119       |     Follow_up days population 0-19 years of age at   January 1st  2020            |     Numeric                              |     Days from   vax2age   0-19                          |
+|     Followup_2029       |     Follow_up days population 20-29 years of age at   January 1st  2020           |     Numeric                              |     Days from   vax2age   20-29                         |
+|     Followup_3039       |     Follow_up days population 30-39 years of age at   January 1st  2020           |     Numeric                              |     Days from   vax2age   30-39                         |
+|     Followup_4049       |     Follow_up days population 40-49 years of age at   January 1st  2020           |     Numeric                              |     Days from   vax2age   40-49                         |
+|     Followup_5059       |     Follow_up days population 50-59 years of age at   January 1st  2020           |     Numeric                              |     Days from   vax2age   50-59                         |
+|     Followup_6069       |     Follow_up days population 60-69 years of age at   January 1st  2020           |     Numeric                              |     Days from   vax2age   60-69                         |
+|     Followup_7079       |     Follow_up days population 70-79 years of age at   January 1st  2020           |     Numeric                              |     Days from   vax2age   70-79                         |
+|     Followup_80         |     Follow_up days population 80 years of age and older   at January 1st  2020    |     Numeric                              |     Days from   vax2age   80 and older                  |
 
 
 
