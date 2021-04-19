@@ -45,6 +45,12 @@ This page described the data models of such datasets. Datasets are divided into 
      <li> <a href="#followup_from_vax">D4_followup_from_vax</li>
    </ul>
 
+<li> Data Model for doses of vaccination: 
+   <ul>
+     <li> <a href="#doses_weeks">D4_doses_weeks</li>
+     <li> <a href="#distance_doses">D4_distance_doses</li>
+   </ul>
+
 </ul>
 
 ## <a name="functional_list"></a> Functional datasets
@@ -511,13 +517,49 @@ D3_vaccin_cohort.
 
 
 
+<br>
+<br>
+<br>
+<a name="doses_weeks"></a><hr />
+<br>
+<br>
+<br>
 
+## D4_doses_weeks
 
+From D3_vaxweeks.
 
+Fully stratified table by datasource, year, weeknumber, birthcat, sex, at_risk, dose, type_vax1, type_vax2,  with sum of persons and sum of doses 
+Risk factors measured at date of first vaccination.
 
+|     Datasource                           |     year          |     Week number    |     Birthcohort   persons                                                                          |     Sex                |     At_Risk           |     Dose                                   |     Type_vax1                                            |     Type_vax2                                            |     Number of   persons present in week    |     Number of   doses in week    |
+|------------------------------------------|-------------------|--------------------|----------------------------------------------------------------------------------------------------|------------------------|-----------------------|--------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|--------------------------------------------|----------------------------------|
+|     ARS <br> BIFAP <br> PHARMP <br> CPRD    |     2020, 2021    |     0, 1, 2,..     |     <1940 <br> 1940-1949 <br> 1950-1959 <br> 1960-1969 <br> 1970-1979 <br> 1980-1989 <br> 1990+          |     Male <br> Female    |     0=no <br> 1=yes    |     1=dose1 <br> 2=dose2 <br> UNK=unknown    |     Pfizer <br> Moderna <br> AZ <br> Janssen <br> Unknown    |     Pfizer <br> Moderna <br> AZ <br> Janssen <br> Unknown    |                                            |                                  |
 
+<br>
+<br>
+<br>
+<a name="distance_doses"></a><hr />
+<br>
+<br>
+<br>
 
+## D4_distance_doses
 
+Use D3_vaccin_cohort.
+
+|     Name                         |     Description                                                                                                                                                                                 |     Format/Vocabulary                    |     Comments    |
+|----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|-----------------|
+|     Datasource                   |                                                                                                                                                                                                 |     ARS     BIFAP     CPRD     PHARMO    |                 |
+|     Distance_P25_Pfizer1_2       |     Distance   between 1st and second dose (date_vax2_date_vax1) for   typ_vax1=pfizer and type_vax2 Pfizer     for not   empty(date_vax2) and  25th   percentile of distribution               |     Integer                              |                 |
+|     Distance_P50_Pfizer1_2       |     Distance   between 1st and second dose (date_vax2_date_vax1) for   typ_vax1=pfizer and type_vax2 Pfizer     for not   empty(date_vax2) and  50th   percentile of distribution               |     Integer                              |                 |
+|     Distance_P75_   Pfizer1_2    |     Distance   between 1st and second dose (date_vax2_date_vax1) for   typ_vax1=pfizer and type_vax2 Pfizer     for not   empty(date_vax2) and  75th   percentile of distribution               |     Integer                              |                 |
+|     Distance_P25_Moderna1_2      |     Distance   between 1st and second dose (date_vax2_date_vax1) for   typ_vax1=Moderna and type_vax2 Moderna     for not   empty(date_vax2) and  25th   percentile of distribution             |     Integer                              |                 |
+|     Distance_P50_Moderna1_2      |     Distance   between 1st and second dose (date_vax2_date_vax1) for   typ_vax1=Moderna and type_vax2 Moderna     for not   empty(date_vax2) and  50th   percentile of distribution             |     Integer                              |                 |
+|     Distance_P75_Moderna1_2      |     Distance   between 1st and second dose (date_vax2_date_vax1) for typ_vax1=Moderna   and type_vax2 Moderna     for not   empty(date_vax2) and  75th   percentile of distribution             |     Integer                              |                 |
+|     Distance_P25_AZ_2            |     Distance   between 1st and second dose (date_vax2_date_vax1) for   typ_vax1=Astrazeneca and type_vax2 Astrazeneca     for not   empty(date_vax2) and  25th   percentile of distribution     |     Integer                              |                 |
+|     Distance_P50_AZ_1            |     Distance   between 1st and second dose (date_vax2_date_vax1) for typ_vax1=   Astrazeneca and type_vax2 Astrazeneca     for not   empty(date_vax2) and  50th   percentile of distribution    |     Integer                              |                 |
+|     Distance_P75_AZ_1            |     Distance   between 1st and second dose (date_vax2_date_vax1) for typ_vax1=   Astrazeneca and type_vax2 Astrazeneca     for not   empty(date_vax2) and  75th   percentile of distribution    |     Integer                              |                 |
 
 
 
