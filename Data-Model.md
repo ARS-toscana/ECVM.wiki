@@ -161,3 +161,77 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 |     dose                    |     which dose the person is exposed to   in this observation period    |     integer    |     1 =  the period of observation   is included between study_entry_date_vax1 and     study_exit_date_vax1      2 =  the period of observation   is included between study_entry_date_vax2 and     study_exit_date_vax2    |                                                           |
 |     Week_                   |     Weeks since vax dose                                                |     integer    |     <1 =’0-1’     <2 >1=’1-2’     etc                                                                                                                                                                                       |     floor(study_exit_date_vax dose-date_vax dose)/7       |
 |     Month                   |     Calendar Month                                                      |                |                                                                                                                                                                                                                             |                                                           |
+
+
+<br>
+<br>
+<br>
+<a name="D3_PERSONS_with_basic_exclusion_criteria "></a><hr />
+<br>
+<br>
+<br>
+
+
+## D3_PERSONS_with_basic_exclusion_criteria 
+| Name                                          | Description                           | Format/Vocabulary | Comments |
+|-----------------------------------------------|---------------------------------------|-------------------|----------|
+| person_id                                     | All subjects in PERSONS               |                   |          |
+| sex_or_birth_date_missing                     |                                       |                   |          |
+| Birth_date_aabsurd                            |                                       |                   |          |
+| no_observation_period                         |                                       |                   |If date is imputed this is acceptable          |
+| death_before_study_entry                      |                                       |                   |          |
+| no_observation_period_including_ _study_start |                                       |                   |          |
+
+
+<br>
+<br>
+<br>
+<a name="Flowchart_basic_exclusion_criteria "></a><hr />
+<br>
+<br>
+<br>
+
+
+## Flowchart_basic_exclusion_criteria 
+
+|     Name                                                 |     Description    |     Format/Vocabulary                |     Comments                                                   |
+|----------------------------------------------------------|--------------------|--------------------------------------|----------------------------------------------------------------|
+|     A_   sex_or_birth_date_missing                       |                    |     0 = excluded     1 = included    |                                                                |
+|     B_   Birth_date_aabsurd                              |                    |     0 = excluded     1 = included    |                                                                |
+|     C_no_observation_period                              |                    |     0 = excluded     1 = included    |                                                                |
+|     D_   death_before_study_entry                        |                    |     0 = excluded     1 = included    |                                                                |
+|     E_no_observation_period_including_   _study_start    |                    |     0 = excluded     1 = included    |                                                                |
+|     N                                                    |                    |                                      |     number of   persons in this combination of the criteria    |
+
+
+
+<br>
+<br>
+<br>
+<a name="D3_source_population_exclusion_criteria "></a><hr />
+<br>
+<br>
+<br>
+
+## D3_source_population_exclusion_criteria 
+
+
+| Name                | Description                                | Format/Vocabulary                                                                                             | Comments                                                                                                 |
+|---------------------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
+| person_id           | All subjects in D4_study_source_population |                                                                                                               |                                                                                                          |
+| insufficient_run_in | Less than 365 days of lookback, at January 2020, or if they are born during 365 days of lookback. (1/1/2020- op_start_date_max)<365|  | this criterion does not apply to persons whose observation period of interest starts with the birth date |
+
+<br>
+<br>
+<br>
+<a name="Flowchart_exclusion_criteria "></a><hr />
+<br>
+<br>
+<br>
+
+## Flowchart_exclusion_criteria 
+
+| Name                   | Description | Format/Vocabulary         | Comments                                             |
+|------------------------|-------------|---------------------------|------------------------------------------------------|
+| A_ insufficient_run_in |             | 0 = excluded 1 = included |                                                      |
+| N                      |             |                           | number of person in this combination of the criteria |
