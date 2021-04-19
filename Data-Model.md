@@ -51,9 +51,61 @@ This page described the data models of such datasets. Datasets are divided into 
      <li> <a href="#distance_doses">D4_distance_doses</li>
    </ul>
 
+<li> Code counts : 
+   <ul>
+     <li> <a href="#counts_in_CDMinstance">code_counts_in_CDMinstance</li>
+     <li> <a href="#counts_in_study_population">code_counts_in_study_population_OUTCOME_YYYY</li>
+     <li> <a href="#all_components">all_components_OUTCOME</li>
+   </ul>
+
 </ul>
 
 ## <a name="functional_list"></a> Functional datasets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 <br>
@@ -564,15 +616,56 @@ Use D3_vaccin_cohort.
 
 
 
+<br>
+<br>
+<br>
+<a name="counts_in_CDMinstance"></a><hr />
+<br>
+<br>
+<br>
+
+## code_counts_in_CDMinstance
+
+Based on population in PERSONS. This table allows inspecting the specific code associated to study variables defined in the CDM instance.
+
+|     Conceptset    |     Code    |     Coding system                                 |     Meaning     |     Count_n    |
+|-------------------|-------------|---------------------------------------------------|-----------------|----------------|
+|                   |             |     ICD9CM, ICD10CM,   Read, SNOMED, ICPC, ATC    |                 |                |
 
 
+<br>
+<br>
+<br>
+<a name="counts_in_study_population"></a><hr />
+<br>
+<br>
+<br>
 
+## code_counts_in_study_population_OUTCOME_YYYY
 
+Based on population in D3_study_population, only count first events. This table allows inspecting the specific diagnostic codes associated to observed occurrences of the outcome.
 
+|     AESI    |     Code    |     Coding system                            |     Meaning of_event    |     Count_n    |
+|-------------|-------------|----------------------------------------------|-------------------------|----------------|
+|             |             |     ICD9CM, ICD10CM,   Read, SNOMED, ICPC    |                         |                |
 
+<br>
+<br>
+<br>
+<a name="all_components"></a><hr />
+<br>
+<br>
+<br>
 
+## all_components_OUTCOME
 
+In this table, all combinations of narrow and meaning in the study population are observed. This allows quatifying to which extent each data bank contributes to the ascertainment of the outcome.
 
+|     possible_meaning1    |     possible_meaning2    |     …    |     narrow_meaning1    |     narrow_meaning2    |          |     todrop    |     N          |
+|--------------------------|--------------------------|----------|------------------------|------------------------|----------|---------------|----------------|
+|     0                    |     0                    |     0    |     0                  |     0                  |          |     0         |     3568303    |
+|     1                    |     0                    |     0    |     0                  |     0                  |          |     0         |     45         |
+|     1                    |     1                    |     0    |     0                  |     0                  |          |     0         |     3          |
 
 
 
