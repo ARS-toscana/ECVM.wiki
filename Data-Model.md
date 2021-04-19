@@ -1,1 +1,94 @@
-## Data Model
+The ECVM script is composed of multiple steps. In each step, one or more datasets are required as input and one or more new datasets are produced as output. 
+This page described the data models of such datasets. Datasets are divided into three groups: 
+
+* [datasets to be exported](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-Model#export_list): mostly D4 datasets
+* [main datasets](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-Model#main_list): mostly D3 datasets
+* [functional datasets](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-Model#functional_list): mostly D3 datasets
+
+## <a name="export_list"></a> Datasets to be exported
+
+## <a name="#main_list"></a> Main datasets
+<br>
+
+<ul>
+<li> <a href="#study_source_population">D4_study_source_population<I></a></li>
+<li> <a href="#D3_study_population">D3_study_population<I></a></li>
+
+</ul>
+
+## <a name="functional_list"></a> Functional datasets
+
+
+<br>
+<br>
+<br>
+<a name="study_source_population"></a><hr />
+<br>
+<br>
+<br>
+
+### D4_study_source_population
+The **unit of observation** of this table is all the persons that have an observation period overlapping 01-01-2020.
+
+|     variable                              |     Description                                                                                                                                                        |     format       |     vocabulary            |     comments    |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|---------------------------|-----------------|
+|     person_id                             |     unique person   identifier                                                                                                                                         |                  |     from cdm   persons    |                 |
+|     sex                                   |     sex at instance creation                                                                                                                                           |     character    |     from cdm   persons    |                 |
+|     date_of_birth                         |     date of birth                                                                                                                                                      |     date         |     yyyymmdd              |                 |
+|     date_of_death                         |     date of death                                                                                                                                                      |     date         |     yyyymmdd              |                 |
+|     study_entry_date                      |     date at which subject enters the   study, maximum(01-01-2020, date_of_birth, op_start_date) periods, and inclusion criteria (for all 01-01-2020)                   |     date         |     yyyymmdd              |                 |
+|     Start_follow_up   (start_lookback)    |     study_entry_date – 365 days                                                                                                                                        |                  |                           |                 |
+|     study_exit_date                       |     minimum between exit_spell_category ( overlapping   spell), date of death, end of study period, and recommended end date or date_creation  (both in cdm_source)    |     date         |     yyyymmdd              |                 |
+
+
+<br>
+<br>
+<br>
+<a name="D3_study_population"></a><hr />
+<br>
+<br>
+<br>
+
+### D3_study_population
+
+In this table, dates of vaccination (if any) are included, as well as covariates (age, at-risk conditions) at the three times
+<ul>
+<li>	study entry date </li>
+<li>	date vax 1 </li>
+</ul>
+<br>
+
+The **unit of observation** of this table is all persons in D3_study_source_population.
+
+
+|     variable                               |     Description                                                           |     format       |     vocabulary                                                |     comments                                                                                                                                                        |
+|--------------------------------------------|---------------------------------------------------------------------------|------------------|---------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|     person_id                              |     unique person identifier                                              |                  |     from cdm   persons                                        |                                                                                                                                                                     |
+|     sex                                    |     sex   at instance creation                                            |     character    |     from cdm   persons                                        |                                                                                                                                                                     |
+|     date_of_birth                          |     date   of birth                                                       |     date         |     yyyymmdd                                                  |                                                                                                                                                                     |
+|     start_lookback                         |     Date of start of observation period                                   |     date         |     yyyymmdd                                                  |     Should be   1/1/2019 unless born later (includes the period for covariate assessment                                                                            |
+|     study_entry_date                       |     as in D3_study_source_population                                      |     date         |     yyyymmdd                                                  |                                                                                                                                                                     |
+|     study_exit_date                        |     as in D3_study_source_population                                      |     date         |     yyyymmdd                                                  |                                                                                                                                                                     |
+|     date_vax1                              |     date of first COVAI-19 vaccination, if any                            |     date         |                                                               |     if the person has not been vaccinated at study_exit_date, this variable is   missing                                                                            |
+|     date_vax2                              |     date of second COVID-19 vaccination, if any                           |     date         |                                                               |     if the person has not received a second dose at study_exit_date,   this variable is missing                                                                     |
+|     age_at_study_entry                     |     age at study_entry_date                                               |     integer      |                                                               |                                                                                                                                                                     |
+|     risk_factor _at_study_entry*           |     whether the person had risk_factor at at study_entry_date             |     binary       |     0=no     1=yes                                            |     the   variables risk factor_at_study_entry   are descrived in section 5                                                                                         |
+|     immunosuppressants_at_study_entry      |     whether the person had used immunosuppressants at study_entry_date    |     binary       |     0=no     1=yes                                            |     the   variable immunosuppressant at_study_entry   is descrived in section 5                                                                                     |
+|     at_risk_at_study_entry                 |     Any of the covariate diagnoses or   proxy drugs                       |     binary       |     0=no     1=yes                                            |                                                                                                                                                                     |
+|     age_at_date_vax_1                      |     age at date_vax_1                                                     |     integer      |                                                               |                                                                                                                                                                     |
+|     risk_factor _at_ date_vax_1            |     whether the person had risk_factor at at study_entry_date             |     binary       |     0=no     1=yes                                            |     the   variables risk factor_at_study_entry   are descrived in section 5                                                                                         |
+|     immunosuppressants_at_   date_vax_1    |     whether the person had used immunosuppressants at study_entry_date    |     binary       |     0=no     1=yes                                            |     the   variable immunosuppressant at_study_entry   is descrived in section 5                                                                                     |
+|     at_risk_at_ date_vax_1                 |     Any of the covariate diagnoses or   proxy drugs                       |     binary       |     0=no     1=yes                                            |                                                                                                                                                                     |
+|     type_vax_1                             |     brand of vaccine 1, if any                                            |     string       |     Pfizer     Moderna     AstraZeneca     Janssen     UNK    |                                                                                                                                                                     |
+|     type_vax_2                             |     brand of vaccine 2, if any                                            |     string       |     Pfizer     Moderna     AstraZeneca     Janssen     UNK    |     type_vax_2 should never be Janssen                                                                                                                              |
+|     study_entry_date_vax1                  |     study entry date in the cohort vax 1                                  |     date         |                                                               |     if date_vax1    missing: NA; otherwise, date_vax1                                                                                                               |
+|     study_exit_date_vax1                   |     study exit date in the cohort vax 1                                   |     date         |                                                               |     if date_vax1    missing: NA; otherwise, if date_vax2 missing: study_exit_date, otherwise: date_vax2-1                                                           |
+|     study_entry_date_vax2                  |     study entry date in the cohort vax 2                                  |     date         |                                                               |     if date_vax2 missing: NA; otherwise, date_vax2                                                                                                                  |
+|     study_exit_date_vax2                   |     study exit date in the cohort vax 2                                   |     date         |                                                               |     if date_vax2 missing: NA; otherwise, study_exit_date,                                                                                                           |
+|     fup_days                               |     Total days   in follow- up                                            |                  |                                                               |     Study_exit_date   –study_entry_date                                                                                                                             |
+|     fup_no_vax                             |     days in follow-up in the non-vaccinated cohort                        |     int          |                                                               |     days since study_entry_date to study_exit_date,   otherwise                                                                                                     |
+|     fup_vax1                               |     days in follow-up in the cohort of vaccinated   with 1 dose           |     int          |                                                               |     if date_vax1    missing: NA; otherwise, days since date_vax1 to date_vax2, if date_vax2 is non missing; days since   date_vax1 to study_exit_date, otherwise    |
+|     fup_vax2                               |     days in follow-up in the cohort of vaccinated   with 2 doses          |     int          |                                                               |     if date_vax2    missing: NA; otherwise, days since date_vax2 to study_exit_date                                                                                 |
+
+<br>
+* risk_factor may be equal to: cancer, diabetes, obesity, cardiovascular disease, chronic lung disease, chronic kidney disease, hiv, or sickle cell disease.
