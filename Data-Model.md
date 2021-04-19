@@ -15,6 +15,7 @@ This page described the data models of such datasets. Datasets are divided into 
 <li> <a href="#study_population">D3_study_population<I></a></li>
 <li> <a href="#vaccin_cohort">D3_vaccin_cohort<I></a></li>
 <li> <a href="#vaxweeks">D3_vaxweeks<I></a></li>
+
 <li> data model for Flowchart: 
    <ul>
      <li> <a href="#PERSONS_with_basic_exclusion_criteria ">D3_PERSONS_with_basic_exclusion_criteria </li>
@@ -22,6 +23,7 @@ This page described the data models of such datasets. Datasets are divided into 
      <li> <a href="#source_population_exclusion_criteria ">D3_source_population_exclusion_criteria </li>
      <li> <a href="#Flowchart ">Flowchart_exclusion_criteria </li>
    </ul>
+
 
 <li> Data model for descriptives study population: 
    <ul>
@@ -32,6 +34,17 @@ This page described the data models of such datasets. Datasets are divided into 
      <li> <a href="#followup_fromstudystart">D4_ followup_fromstudystart</li>
 
    </ul>
+
+
+<li> Data models for descriptives study population at vaccination: 
+   <ul>
+     <li> <a href="#descriptive_dataset_age_vax1">D4_descriptive_dataset_age_vax1</li>
+     <li> <a href="#descriptive_dataset_ageband_vax">D4_descriptive_dataset_ageband_vax</li>
+     <li> <a href="#descriptive_dataset_sex_vaccination">D4_descriptive_dataset_sex_vaccination</li>
+     <li> <a href="#descriptive_dataset_covariate_vax">D4_descriptive_dataset_covariate_vax</li>
+     <li> <a href="#followup_from_vax">D4_followup_from_vax</li>
+   </ul>
+
 </ul>
 
 ## <a name="functional_list"></a> Functional datasets
@@ -362,3 +375,128 @@ From D3_study_population.
 |     Followup_80         |     Follow_up days population 80 years of age and older   at January 1st  2020    |     Numeric                              |     Days between End_fup_study-Start_fup_study for age 80 and older                                                         |
 |     Followup_2020       |     Follow_up days population all ages in 2020                                    |     Numeric                              |     Days between 31-12-2020- Start_fup_study for   End_fup_study>1-1-2021     Or otherwise End_fup_study-Start_fup_study    |
 |     Followup_2021       |     Follow_up days population all ages in 2020                                    |     Numeric                              |     Days between End_fup_study=01-01-2021 for end_fup_study >1-1-2021                                                       |
+
+
+
+
+<br>
+<br>
+<br>
+<a name="descriptive_dataset_age_vax1"></a><hr />
+<br>
+<br>
+<br>
+
+## D4_descriptive_dataset_age_vax1
+
+Descriptive of age at study_entry_date for all the D3_Vaccin_cohort.
+
+|     Name             |     Description                                                                                                |     Format/Vocabulary                                                                                                                                                               |     Comments    |
+|----------------------|----------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
+|     Datasource       |                                                                                                                |     ARS     BIFAP     CPRD     PHARMO                                                                                                                                               |                 |
+|     Vax_dose1        |     Type vaccine   dose 1                                                                                      |     Pfizer     Moderna     AstraZeneca     Janssen     UNK                                                                                                                          |                 |
+|     Month_vax1       |     Month of   date_vax1                                                                                       |     12=dec 2020     1=jan 2021     2=Feb 2021     3=March 2021     4=APRIL 2021     5=MAY 2021     6=JUNE 2021     7=JULY 2021     8=AUGUST 2021     9=SEPT 2021     10=OKT 2021    |                 |
+|     Followup_vax1    |     Person days   of follow-up summed across all subjects in the study population from date_vax1 UNTIL VAX2    |     Integer                                                                                                                                                                         |                 |
+|     Age_P25          |     Age at   date_vax1 25th percentile of distribution                                                         |     Integer                                                                                                                                                                         |                 |
+|     Age_P50          |     Age at   date_vax1, 50th percentile of distribution                                                        |     Integer                                                                                                                                                                         |                 |
+|     Age_p75          |     Age at   date_vax175th percentile of distribution                                                          |     Integer                                                                                                                                                                         |                 |
+|     Age_mean         |     Age at   date_vax1, mean of distribution                                                                   |     Integer                                                                                                                                                                         |                 |
+|     Age_min          |     Age at   date_vax1, minimum of distribution                                                                |     Integer                                                                                                                                                                         |                 |
+|     Age_max          |     Age at   date_vax1, maximum of distribution                                                                |     Integer                                                                                                                                                                         |                 |
+
+
+
+<br>
+<br>
+<br>
+<a name="descriptive_dataset_ageband_vax"></a><hr />
+<br>
+<br>
+<br>
+
+## D4_descriptive_dataset_ageband_vax
+
+Counts of age bands at study_entry_date, for the D3_Vaccin_cohort.
+
+
+<br>
+<br>
+<br>
+<a name="descriptive_dataset_sex_vaccination"></a><hr />
+<br>
+<br>
+<br>
+
+## D4_descriptive_dataset_sex_vaccination
+
+Counts of age bands at January 1, 2020, for the D3_study population.
+
+
+<br>
+<br>
+<br>
+<a name="descriptive_dataset_covariate_vax"></a><hr />
+<br>
+<br>
+<br>
+
+## D4_descriptive_dataset_covariate_vax
+
+Occurrences of covariates at start vaccination, FROM D3_vaccin_cohort.
+
+
+<br>
+<br>
+<br>
+<a name="followup_from_vax"></a><hr />
+<br>
+<br>
+<br>
+
+## D4_followup_from_vax
+
+D3_vaccin_cohort.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
