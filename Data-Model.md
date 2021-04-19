@@ -418,6 +418,19 @@ Descriptive of age at study_entry_date for all the D3_Vaccin_cohort.
 
 Counts of age bands at study_entry_date, for the D3_Vaccin_cohort.
 
+|     Name           |     Description                                              |     Format/Vocabulary                                         |     Comments    |
+|--------------------|--------------------------------------------------------------|---------------------------------------------------------------|-----------------|
+|     Datasource     |                                                              |     ARS     BIFAP     CPRD     PHARMO                         |                 |
+|     Type_vax1      |     Type vaccine   dose 1                                    |     Pfizer     Moderna     AstraZeneca     Janssen     UNK    |                 |
+|     AgeCat_019     |     Number of   subjects start vaccination age_vax1 0-19     |     Integer                                                   |                 |
+|     AgeCat_2029    |     Number of   subjects start vaccination age_vax1 20-29    |     Integer                                                   |                 |
+|     AgeCat_3039    |     Number of   subjects start vaccination age_vax1 30-39    |     Integer                                                   |                 |
+|     AgeCat_4049    |     Number of   subjects start vaccination age_vax1 40-49    |     Integer                                                   |                 |
+|     AgeCat_5059    |     Number of   subjects start vaccination age_vax1 50-59    |     Integer                                                   |                 |
+|     AgeCat_6069    |     Number of   subjects start vaccination age_vax1 60-69    |     Integer                                                   |                 |
+|     AgeCat_7079    |     Number of   subjects start vaccination age_vax1 70-79    |     Integer                                                   |                 |
+|     Agecat_80+     |     Number of subjects   start vaccination age_vax1 80+      |     Integer                                                   |                 |
+
 
 <br>
 <br>
@@ -430,6 +443,13 @@ Counts of age bands at study_entry_date, for the D3_Vaccin_cohort.
 ## D4_descriptive_dataset_sex_vaccination
 
 Counts of age bands at January 1, 2020, for the D3_study population.
+
+|     Name          |     Description              |     Format/Vocabulary                                         |     Comments    |
+|-------------------|------------------------------|---------------------------------------------------------------|-----------------|
+|     Datasource    |                              |     ARS <br> BIFAP <br> CPRD <br> PHARMO                         |                 |
+|     Type_vax1     |     Type vaccine   dose 1    |     Pfizer <br> Moderna <br> AstraZeneca <br> Janssen <br> UNK    |                 |
+|     Sex_male      |     Number of   subjects     |     Number,   integer                                         |                 |
+|     Sex_female    |     Number of   subjects     |     Number,   integer                                         |                 |
 
 
 <br>
@@ -444,6 +464,12 @@ Counts of age bands at January 1, 2020, for the D3_study population.
 
 Occurrences of covariates at start vaccination, FROM D3_vaccin_cohort.
 
+|     Name                  |     Description                                              |     Format/Vocabulary                                         |     Comments    |
+|---------------------------|--------------------------------------------------------------|---------------------------------------------------------------|-----------------|
+|     Datasource            |                                                              |     ARS <br> BIFAP <br> CPRD <br> PHARMO                         |                 |
+|     Type_vax1             |     Type vaccine dose 1                                      |     Pfizer <br> Moderna <br> AstraZeneca <br> Janssen <br> UNK    |                 |
+|     risk_factor           |     CV Cancer CLD HIV CKD Diabetes Obesity   Sicklecell ;    |     integer                                                   |     Sum yes     |
+|     immunosuppressants    |     proxy drug prior to date_vax1                            |     integer                                                   |     Sum yes     |
 
 <br>
 <br>
