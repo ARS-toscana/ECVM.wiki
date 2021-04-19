@@ -12,16 +12,26 @@ This page described the data models of such datasets. Datasets are divided into 
 
 <ul>
 <li> <a href="#study_source_population">D4_study_source_population<I></a></li>
-<li> <a href="#D3_study_population">D3_study_population<I></a></li>
-<li> <a href="#D3_vaccin_cohort">D3_vaccin_cohort<I></a></li>
-<li> <a href="#D3_vaxweeks">D3_vaxweeks<I></a></li>
+<li> <a href="#study_population">D3_study_population<I></a></li>
+<li> <a href="#vaccin_cohort">D3_vaccin_cohort<I></a></li>
+<li> <a href="#vaxweeks">D3_vaxweeks<I></a></li>
 <li> data model for Flowchart: 
    <ul>
-     <li> <a href="#D3_PERSONS_with_basic_exclusion_criteria ">D3_PERSONS_with_basic_exclusion_criteria </li>
-     <li> <a href="#Flowchart_basic_exclusion_criteria ">Flowchart_basic_exclusion_criteria </li>
-     <li> <a href="#D3_source_population_exclusion_criteria ">D3_source_population_exclusion_criteria </li>
-     <li> <a href="#Flowchart_exclusion_criteria ">Flowchart_exclusion_criteria </li>
+     <li> <a href="#PERSONS_with_basic_exclusion_criteria ">D3_PERSONS_with_basic_exclusion_criteria </li>
+     <li> <a href="#Flowchart_basic ">Flowchart_basic_exclusion_criteria </li>
+     <li> <a href="#source_population_exclusion_criteria ">D3_source_population_exclusion_criteria </li>
+     <li> <a href="#Flowchart ">Flowchart_exclusion_criteria </li>
+   </ul>
 
+<li> Data model for descriptives study population: 
+   <ul>
+     <li> <a href="#descriptive_dataset_age_studystart">D4_descriptive_dataset_age_studystart</li>
+     <li> <a href="#descriptive_dataset_ageband_studystart">D4_descriptive_dataset_ageband_studystart</li>
+     <li> <a href="#descriptive_dataset_sex_studystart">D4_descriptive_dataset_sex_studystart</li>
+     <li> <a href="#descriptive_dataset_covariate_studystart">D4_descriptive_dataset_covariate_studystart</li>
+     <li> <a href="#followup_fromstudystart">D4_ followup_fromstudystart</li>
+
+   </ul>
 </ul>
 
 ## <a name="functional_list"></a> Functional datasets
@@ -52,7 +62,7 @@ The **unit of observation** of this table is all the persons that have an observ
 <br>
 <br>
 <br>
-<a name="D3_study_population"></a><hr />
+<a name="study_population"></a><hr />
 <br>
 <br>
 <br>
@@ -105,7 +115,7 @@ The **unit of observation** of this table is all persons in D3_study_source_popu
 <br>
 <br>
 <br>
-<a name="D3_vaccin_cohort"></a><hr />
+<a name="vaccin_cohort"></a><hr />
 <br>
 <br>
 <br>
@@ -142,7 +152,7 @@ The **unit of observation** of this table is all persons in D3_study_source_popu
 <br>
 <br>
 <br>
-<a name="D3_vaxweeks"></a><hr />
+<a name="vaxweeks"></a><hr />
 <br>
 <br>
 <br>
@@ -166,7 +176,7 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 <br>
 <br>
 <br>
-<a name="D3_PERSONS_with_basic_exclusion_criteria "></a><hr />
+<a name="PERSONS_with_basic_exclusion_criteria"></a><hr />
 <br>
 <br>
 <br>
@@ -186,7 +196,7 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 <br>
 <br>
 <br>
-<a name="Flowchart_basic_exclusion_criteria "></a><hr />
+<a name="Flowchart_basic"></a><hr />
 <br>
 <br>
 <br>
@@ -208,7 +218,7 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 <br>
 <br>
 <br>
-<a name="D3_source_population_exclusion_criteria "></a><hr />
+<a name="source_population_exclusion_criteria"></a><hr />
 <br>
 <br>
 <br>
@@ -224,7 +234,7 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 <br>
 <br>
 <br>
-<a name="Flowchart_exclusion_criteria "></a><hr />
+<a name="Flowchart"></a><hr />
 <br>
 <br>
 <br>
@@ -235,3 +245,59 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 |------------------------|-------------|---------------------------|------------------------------------------------------|
 | A_ insufficient_run_in |             | 0 = excluded 1 = included |                                                      |
 | N                      |             |                           | number of person in this combination of the criteria |
+
+
+
+<br>
+<br>
+<br>
+<a name="descriptive_dataset_age_studystart"></a><hr />
+<br>
+<br>
+<br>
+
+## D4_descriptive_dataset_age_studystart
+
+<br>
+<br>
+<br>
+<a name="descriptive_dataset_ageband_studystart"></a><hr />
+<br>
+<br>
+<br>
+
+## D4_descriptive_dataset_ageband_studystart
+
+
+<br>
+<br>
+<br>
+<a name="descriptive_dataset_sex_studystart"></a><hr />
+<br>
+<br>
+<br>
+
+## D4_descriptive_dataset_sex_studystart
+
+<br>
+<br>
+<br>
+<a name="descriptive_dataset_covariate_studystart"></a><hr />
+<br>
+<br>
+<br>
+
+## D4_descriptive_dataset_covariate_studystart
+
+<br>
+<br>
+<br>
+<a name="followup_fromstudystart"></a><hr />
+<br>
+<br>
+<br>
+
+## D4_followup_fromstudystart
+
+
+
