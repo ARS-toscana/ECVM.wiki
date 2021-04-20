@@ -1,9 +1,9 @@
 The ECVM script is composed of multiple steps. In each step, one or more datasets are required as input and one or more new datasets are produced as output. 
 This page described the data models of such datasets. Datasets are divided into three groups: 
 
-* [datasets to be exported](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-Model#export_list): mostly D4 datasets
-* [main datasets](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-Model#main_list): mostly D3 datasets
-* [functional datasets](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-Model#functional_list): mostly D3 datasets
+* [datasets to be exported](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#export_list): mostly D4 datasets
+* [main datasets](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#main_list): mostly D3 datasets
+* [functional datasets](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#functional_list): mostly D3 datasets
 
 ## <a name="export_list"></a> Datasets to be exported
 <ul>
