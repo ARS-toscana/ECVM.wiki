@@ -22,7 +22,7 @@ This page described the data models of such datasets. Datasets are divided into 
 </ul>
 
 
-## <a name="#main_list"></a> Main datasets
+## <a name="main_list"></a> Main datasets
 <br>
 
 <ul>
