@@ -64,7 +64,7 @@ In this step the function [CreateSpells](https://github.com/ARS-toscana/CreateSp
 
   **parameters** : this_datasource_has_subpopulations, subpopulations,
 
-  **output**: Flowchart_exclusion_criteria,  D4_study_population (data model)
+  **output**: Flowchart_exclusion_criteria,  D4_study_population (data model), D4_study_source_population
 
   **output parameters**: subpopulations_non_empty
 
