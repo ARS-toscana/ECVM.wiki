@@ -101,7 +101,7 @@ In this step the function CreateFlowchart is used: the selection criteria are ap
 
   **output**: DOSES_BIRTHCOHORTS, COVERAGE_BIRTHCOHORTS
 
-## [step 06_3]: create dashboard tables (T3)
+## [step 06_3]: create descriptive tables (T3)
   **input**: D3_study_population, D3_Vaccin_cohort
 
   **output**: D4_descriptive_dataset_age_studystart, D4_descriptive_dataset_ageband_studystart, D4_descriptive_dataset_sex_studystart, D4_followup_fromstudystart, D4_descriptive_dataset_age_vax1, D4_descriptive_dataset_ageband_vax, D4_descriptive_dataset_sex_vaccination, D4_followup_from_vax, D4_distance_doses
