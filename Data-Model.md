@@ -3,7 +3,7 @@ This page described the data models of such datasets. Datasets are divided into 
 
 * [datasets to be exported](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#export_list): mostly D4 datasets
 * [main datasets](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#main_list): mostly D3 datasets
-* [HTML to be inspected](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#html_list): they describe the D4 and main D3 datasets
+* [HTML to be inspected](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#html_list): these are HTML file containing rapid descriptions of the D4 and main D3 datasets
 * [functional datasets](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#functional_list): mostly D3 datasets
 
 ## <a name="export_list"></a> Datasets to be exported
