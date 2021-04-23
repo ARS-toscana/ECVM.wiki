@@ -76,7 +76,7 @@ In this step the function CreateFlowchart is used: the selection criteria are ap
 
   **parameters** : this_datasource_has_subpopulations, subpopulations,
 
-  **output**: Flowchart_doses, HTML_bar_chart
+  **output**: Flowchart_doses, HTML_flowchart_doses
 
 In this step the function CreateFlowchart is used: the selection criteria are applied and the study population is selected. A flowchart is created as a byproduct.
 
