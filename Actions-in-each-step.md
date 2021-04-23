@@ -76,7 +76,7 @@ In this step the function CreateFlowchart is used: the selection criteria are ap
 
   **parameters** : this_datasource_has_subpopulations, subpopulations,
 
-  **output**: Flowchart_doses, bar_chart (html)
+  **output**: Flowchart_doses, HTML_bar_chart
 
 In this step the function CreateFlowchart is used: the selection criteria are applied and the study population is selected. A flowchart is created as a byproduct.
 
@@ -99,7 +99,7 @@ In this step the function CreateFlowchart is used: the selection criteria are ap
 ## [step 06_2]: create dashboard tables (T3)
   **input**: D3_vaxweeks, D3_Vaccin_cohort, D4_study_source_population
 
-  **output**: DOSES_BIRTHCOHORTS, COVERAGE_BIRTHCOHORTS
+  **output**: DOSES_BIRTHCOHORTS, COVERAGE_BIRTHCOHORTS, HTML_DOSES_BIRTHCOHORTS_description, HTML_COVERAGE_BIRTHCOHORTS_description
 
 ## [step 06_3]: create descriptive tables (T3)
   **input**: D3_study_population, D3_Vaccin_cohort
