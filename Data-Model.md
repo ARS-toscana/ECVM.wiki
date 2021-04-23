@@ -1,8 +1,9 @@
-The ECVM script is composed of multiple steps. In each step, one or more datasets are required as input and one or more new datasets are produced as output. 
+The ECVM script is composed of multiple steps. In each step, one or more datasets are required as input and one or more new datasets are produced as output. HTML files for immediate checks are also produced
 This page described the data models of such datasets. Datasets are divided into three groups: 
 
 * [datasets to be exported](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#export_list): mostly D4 datasets
 * [main datasets](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#main_list): mostly D3 datasets
+* [HTML to be inspected](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#html_list): they describe the D4 and main D3 datasets
 * [functional datasets](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#functional_list): mostly D3 datasets
 
 ## <a name="export_list"></a> Datasets to be exported
@@ -73,6 +74,12 @@ This page described the data models of such datasets. Datasets are divided into 
      <li> <a href="#all_components">all_components_OUTCOME</li>
    </ul>
 
+</ul>
+
+## <a name="html_list"></a> HTML to be inspected
+<ul>
+<li> <a href="#h1">...</a></li>
+<li> <a href="#h2">...</a></li>
 </ul>
 
 ## <a name="functional_list"></a> Functional datasets
