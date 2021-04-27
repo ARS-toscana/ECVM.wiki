@@ -77,11 +77,9 @@ This page described the data models of such datasets. Datasets are divided into 
 </ul>
 
 ## <a name="html_list"></a> HTML to be inspected
-<ul>
-<li> <a href="#h1">...</a></li>
-<li> <a href="#h2">...</a></li>
-<li> <a href="#h3">...</a></li>
-</ul>
+* [COVERAGE BIRTHCOHORTS](https://ars-toscana.github.io/ECVM/HTML_COVERAGE_BIRTHCOHORTS_description.html)
+* [DOSES BIRTHCOHORTS](https://ars-toscana.github.io/ECVM/HTML_DOSES_BIRTHCOHORTS_description.html)
+* [Flowchart doses](https://ars-toscana.github.io/ECVM/HTML_Flowchart_doses_description.html)
 
 ## <a name="functional_list"></a> Functional datasets
 
