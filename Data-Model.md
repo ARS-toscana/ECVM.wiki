@@ -83,9 +83,7 @@ This page described the data models of such datasets. Datasets are divided into 
 <li> data model for individual-level exclusion criteria: 
    <ul>
      <li> <a href="#PERSONS_with_basic_exclusion_criteria ">D3_PERSONS_with_basic_exclusion_criteria </li>
-     <li> <a href="#Flowchart_basic ">Flowchart_basic_exclusion_criteria </li>
      <li> <a href="#source_population_exclusion_criteria ">D3_source_population_exclusion_criteria </li>
-     <li> <a href="#Flowchart ">Flowchart_exclusion_criteria </li>
    </ul>
 
 </ul>
