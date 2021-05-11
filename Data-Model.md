@@ -13,22 +13,6 @@ This page described the data models of such datasets. Datasets are divided into 
     <li> <a href="#Flowchart_basic ">Flowchart_basic_exclusion_criteria </li>
     <li> <a href="#Flowchart ">Flowchart_exclusion_criteria </li>
    </ul>
-
-
-
-
-<li> <a href="#t1">DOSES_BIRTHCOHORTS</a></li>
-<li> <a href="#t2">DOSES_RISKFACTORS</a></li>
-<li> <a href="#t3">COVERAGE_BIRTHCOHORTS</a></li>
-<li> <a href="#t4">COVERAGE_RISKFACTORS</a></li>
-<li> <a href="#t5">RISK_BIRTHCOHORTS_CALENDARTIME</a></li>
-<li> <a href="#t6">RISK_RISKFACTORS_TIMESINCEVACCINATION</a></li>
-<li> <a href="#t7">RISK_BIRTHCOHORTS_TIMESINCEVACCINATION </a></li>
-<li> <a href="#t8">RISK_RISKFACTORS_CALENDARTIME</a></li>
-<li> <a href="#t9">BENEFIT_BIRTHCOHORTS_CALENDARTIME</a></li>
-<li> <a href="#t10">BENEFIT_RISKFACTORS_CALENDARTIME</a></li>
-<li> <a href="#t11">BENEFIT_BIRTHCOHORTS_TIMESINCEVACCINATION</a></li>
-<li> <a href="#t12">BENEFIT_RISKFACTORS_TIMESINCEVACCINATION</a></li>
 <li> Data model for descriptives study population: 
    <ul>
      <li> <a href="#descriptive_dataset_age_studystart">D4_descriptive_dataset_age_studystart</li>
@@ -62,6 +46,22 @@ This page described the data models of such datasets. Datasets are divided into 
      <li> <a href="#all_components">all_components_OUTCOME</li>
    </ul>
 </li>
+
+
+<li> datasets for dashboard: 
+<ul>
+<li> <a href="#t1">DOSES_BIRTHCOHORTS</a></li>
+<li> <a href="#t2">DOSES_RISKFACTORS</a></li>
+<li> <a href="#t3">COVERAGE_BIRTHCOHORTS</a></li>
+<li> <a href="#t4">COVERAGE_RISKFACTORS</a></li>
+<li> <a href="#t5">RISK_BIRTHCOHORTS_CALENDARTIME</a></li>
+<li> <a href="#t6">RISK_RISKFACTORS_TIMESINCEVACCINATION</a></li>
+<li> <a href="#t7">RISK_BIRTHCOHORTS_TIMESINCEVACCINATION </a></li>
+<li> <a href="#t8">RISK_RISKFACTORS_CALENDARTIME</a></li>
+<li> <a href="#t9">BENEFIT_BIRTHCOHORTS_CALENDARTIME</a></li>
+<li> <a href="#t10">BENEFIT_RISKFACTORS_CALENDARTIME</a></li>
+<li> <a href="#t11">BENEFIT_BIRTHCOHORTS_TIMESINCEVACCINATION</a></li>
+<li> <a href="#t12">BENEFIT_RISKFACTORS_TIMESINCEVACCINATION</a></li>
 
 </ul>
 
