@@ -1,10 +1,10 @@
 The ECVM script is composed of multiple steps. In each step, one or more datasets are required as input and one or more new datasets are produced as output. HTML files for immediate checks are also produced
 This page described the data models of such datasets. Datasets are divided into three groups: 
 
-* [datasets to be exported](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#export_list): mostly D4 datasets
-* [main datasets](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#main_list): mostly D3 datasets
+* [datasets to be exported](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#export_list): datasets and csv
 * [HTML to be inspected](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#html_list): these are HTML file containing rapid descriptions of the D4 and main D3 datasets
-* [functional datasets](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#functional_list): mostly D3 datasets
+* [main datasets](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#main_list): observations on PERSONS and on the study population(s)
+* [functional datasets](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#functional_list): inetremdiate steps to obtain the previous datasets
 
 ## <a name="export_list"></a> Datasets to be exported
 <ul>
@@ -66,6 +66,11 @@ This page described the data models of such datasets. Datasets are divided into 
 </ul>
 
 
+## <a name="html_list"></a> HTML to be inspected
+* [COVERAGE BIRTHCOHORTS](https://ars-toscana.github.io/ECVM/HTML_COVERAGE_BIRTHCOHORTS_description.html)
+* [DOSES BIRTHCOHORTS](https://ars-toscana.github.io/ECVM/HTML_DOSES_BIRTHCOHORTS_description.html)
+* [Flowchart doses](https://ars-toscana.github.io/ECVM/HTML_Flowchart_doses_description.html)
+
 ## <a name="main_list"></a> Main datasets
 <br>
 
@@ -85,10 +90,6 @@ This page described the data models of such datasets. Datasets are divided into 
 
 </ul>
 
-## <a name="html_list"></a> HTML to be inspected
-* [COVERAGE BIRTHCOHORTS](https://ars-toscana.github.io/ECVM/HTML_COVERAGE_BIRTHCOHORTS_description.html)
-* [DOSES BIRTHCOHORTS](https://ars-toscana.github.io/ECVM/HTML_DOSES_BIRTHCOHORTS_description.html)
-* [Flowchart doses](https://ars-toscana.github.io/ECVM/HTML_Flowchart_doses_description.html)
 
 ## <a name="functional_list"></a> Functional datasets
 
