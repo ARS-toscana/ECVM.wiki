@@ -8,6 +8,15 @@ This page described the data models of such datasets. Datasets are divided into 
 
 ## <a name="export_list"></a> Datasets to be exported
 <ul>
+<li> flowcharts: 
+   <ul>
+    <li> <a href="#Flowchart_basic ">Flowchart_basic_exclusion_criteria </li>
+    <li> <a href="#Flowchart ">Flowchart_exclusion_criteria </li>
+   </ul>
+
+
+
+
 <li> <a href="#t1">DOSES_BIRTHCOHORTS</a></li>
 <li> <a href="#t2">DOSES_RISKFACTORS</a></li>
 <li> <a href="#t3">COVERAGE_BIRTHCOHORTS</a></li>
@@ -20,27 +29,6 @@ This page described the data models of such datasets. Datasets are divided into 
 <li> <a href="#t10">BENEFIT_RISKFACTORS_CALENDARTIME</a></li>
 <li> <a href="#t11">BENEFIT_BIRTHCOHORTS_TIMESINCEVACCINATION</a></li>
 <li> <a href="#t12">BENEFIT_RISKFACTORS_TIMESINCEVACCINATION</a></li>
-</ul>
-
-
-## <a name="main_list"></a> Main datasets
-<br>
-
-<ul>
-<li> <a href="#study_source_population">D4_study_source_population<I></a></li>
-<li> <a href="#study_population">D3_study_population<I></a></li>
-<li> <a href="#vaccin_cohort">D3_vaccin_cohort<I></a></li>
-<li> <a href="#vaxweeks">D3_vaxweeks<I></a></li>
-
-<li> data model for Flowchart: 
-   <ul>
-     <li> <a href="#PERSONS_with_basic_exclusion_criteria ">D3_PERSONS_with_basic_exclusion_criteria </li>
-     <li> <a href="#Flowchart_basic ">Flowchart_basic_exclusion_criteria </li>
-     <li> <a href="#source_population_exclusion_criteria ">D3_source_population_exclusion_criteria </li>
-     <li> <a href="#Flowchart ">Flowchart_exclusion_criteria </li>
-   </ul>
-
-
 <li> Data model for descriptives study population: 
    <ul>
      <li> <a href="#descriptive_dataset_age_studystart">D4_descriptive_dataset_age_studystart</li>
@@ -72,6 +60,27 @@ This page described the data models of such datasets. Datasets are divided into 
      <li> <a href="#counts_in_CDMinstance">code_counts_in_CDMinstance</li>
      <li> <a href="#counts_in_study_population">code_counts_in_study_population_OUTCOME_YYYY</li>
      <li> <a href="#all_components">all_components_OUTCOME</li>
+   </ul>
+</li>
+
+</ul>
+
+
+## <a name="main_list"></a> Main datasets
+<br>
+
+<ul>
+<li> <a href="#study_source_population">D4_study_source_population<I></a></li>
+<li> <a href="#study_population">D3_study_population<I></a></li>
+<li> <a href="#vaccin_cohort">D3_vaccin_cohort<I></a></li>
+<li> <a href="#vaxweeks">D3_vaxweeks<I></a></li>
+
+<li> data model for individual-level exclusion criteria: 
+   <ul>
+     <li> <a href="#PERSONS_with_basic_exclusion_criteria ">D3_PERSONS_with_basic_exclusion_criteria </li>
+     <li> <a href="#Flowchart_basic ">Flowchart_basic_exclusion_criteria </li>
+     <li> <a href="#source_population_exclusion_criteria ">D3_source_population_exclusion_criteria </li>
+     <li> <a href="#Flowchart ">Flowchart_exclusion_criteria </li>
    </ul>
 
 </ul>
