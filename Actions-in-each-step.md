@@ -106,3 +106,92 @@ In this step the function CreateFlowchart is used: the selection criteria are ap
 
   **output**: D4_descriptive_dataset_age_studystart, D4_descriptive_dataset_ageband_studystart, D4_descriptive_dataset_sex_studystart, D4_followup_fromstudystart, D4_descriptive_dataset_age_vax1, D4_descriptive_dataset_ageband_vax, D4_descriptive_dataset_sex_vaccination, D4_followup_from_vax, D4_distance_doses
 
+# 07 CREATE STUDY VARIABLES
+
+## [step 07_1]: components (T2.2)
+  **input**: concept set datasets of outcomes (narrow and possible), D4_study_population, subpopulations_non_empty
+
+  **parameters**: firstYearComponentAnalysis, secondYearComponentAnalysis, OUTCOME_events, this_datasource_has_subpopulations, date_format, datasources_with_specific_algorithms, exclude_meanings_from_OUTCOME
+
+  **output**: for each outcome <i>OUTCOME</i>,  D3_events_<i>OUTCOME</i>_ <i>TYPE</i> and D3_components_<i>OUTCOME</i> 
+
+In this step the function [MergeFilterAndCollapse](https://github.com/ARS-toscana/MergeFilterAndCollapse/wiki) is used. All outcomes occurred to the persons in the study population during the study period or during lookback are listed. Moreover, components are created for narrow and possible concept sets, for HOSP and PC meanings. Finally, datasource-tailored algorithms are implemented.
+
+## [step 07_2] : create secondary components (T2.2)
+
+**input**: concept set datasets involved in secondary components, D4_study_population
+
+**parameters**: this_datasource_has_subpopulations, SECCOMPONENTS, concept_set_seccomp, rule_seccomp, distance_seccomp, direction_seccomp
+
+**output**: for each secondary component SECCOMP, D3_eventsSecondary_<i>SECCOMP</i>.RData
+
+## [step 07_3] : create events all outcomes (T2)
+
+  **input**: D4_study_population, subpopulations_non_empty, D3_events_OUTCOME_narrow, D3_events_OUTCOME_possible, for all outcomes <i>OUTCOME</i>; conceptsets for CONTROL_events
+
+  **parameters** : OUTCOMEnoCOVID, CONTROL_events, this_datasource_has_subpopulations
+
+ **output**: list_outcomes_observed, D3_events_ALL_OUTCOMES
+
+In this step a list containing all observed outcomes including control outcomes and excluding COVID, and a dataset is created, containing the first occurrence recorded during lookback or during study period of each outcome.
+
+## [step 07_4] : code counts of first occurrence of outcomes in the study population (QC)
+
+  **input**: D4_study_population, D3_events_ALL_OUTCOMES
+
+  **parameters** : this_datasource_has_subpopulations, list_outcomes_observed_only_diagnosis
+
+ **output**: QC_code_counts_in_study_population_<i>OUTCOME</i>_YYYY (exported to csv)
+
+This step counts the codes occurring during each year of the study period of each outcome. Only the first occurrence of each person is included
+
+## [step 07_5]: apply component strategy (QC)
+
+ **input**: D4_study_population, D3_events_<i>OUTCOME</i>_<i>TYPE</i>
+
+  **parameters** : this_datasource_has_subpopulations, firstYearComponentAnalysis, secondYearComponentAnalysis, OUTCOME_events, date_format, subpopulations_non_empty
+
+  **output**: QC_all_components_<i>OUTCOME</i>
+
+In this step outcomes are split in all possible components
+
+## [step 07_6]: covariates at baseline (T2.2)
+
+  **input**: D4_study_population, concept set datasets corresponding to COV_conceptssets, plus the six datasets corresponding to the concept sets of the three outcomes CAD, MYOCARD and HF, which are to be used in the covariate CV: "CV","COVCANCER","COVCOPD","COVCKD","COVDIAB","COVOBES","COVSICKLE"
+
+  **parameters** : this_datasource_has_subpopulations, exclude_meaning_of_event, subpopulations_non_empty
+
+  **output**:  D3_study_population_covariates 
+
+In this step the diagnostic components of the risk factors are created as presence of a diagnostic code during lookback, and added to the study population
+
+## [step 07_7]: Drug Proxy at baseline (T2.2)
+
+  **input**: D4_study_population, concept set datasets in DRUGS_conceptssets ("CV", "COVCOPD", "COVCKD", "COVDIAB")
+
+  **parameters** : this_datasource_has_subpopulations, DRUGS_conceptssets, subpopulations_non_empty,
+ **output**: D3_study_population_DP  
+
+In this step for each subject in the study population a the drug proxy component of each risk factor is created: there must be at least 2 records during 365 days of lookback.
+
+## [step 07_8]: baseline characteristics (T2.3) 
+
+  **input**: D4_study_population, D3_study_population_covariates, subpopulations_non_empty
+
+  **parameters** : this_datasource_has_subpopulations
+
+ **output**: D4_study_population_cov
+
+In this step few simple covariates (age etc) are added to the study population.
+
+## [step 07_9]: ALL covariates at baseline (T2.3)
+
+  **input**: subpopulations_non_empty, D4_study_population, D4_study_population_cov, D3_study_population_DP
+
+  **parameters** : this_datasource_has_subpopulations
+
+ **output**: D3_study_population_cov_ALL 
+
+In this step the diagnostic and the drug proxy component of each risk factor are merged into a composite OR, and added to the study population.
+
+
