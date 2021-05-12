@@ -195,3 +195,14 @@ In this step the diagnostic and the drug proxy component of each risk factor are
   **input**: D3_study_population, D3_Vaccin_cohort
 
   **output**: D4_descriptive_dataset_age_studystart, D4_descriptive_dataset_ageband_studystart, D4_descriptive_dataset_sex_studystart, D4_followup_fromstudystart, D4_descriptive_dataset_age_vax1, D4_descriptive_dataset_ageband_vax, D4_descriptive_dataset_sex_vaccination, D4_followup_from_vax, D4_distance_doses
+
+
+## [step 07_4]: create person time (T3)
+
+  **input**: D4_study_population, D3_events_ALL_OUTCOMES
+
+  **parameters** : this_datasource_has_subpopulations, subpopulations_non_empty, list_outcomes_observed
+
+ **output**: D4_persontime_... 
+
+In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime/wiki) is used. The output contains persontime and counts of all outcomes, measured both as narrow and as broad.
