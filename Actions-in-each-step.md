@@ -2,7 +2,7 @@
 
 
 ## [step 01_1]: create conceptset datasets (T2.1)
- **input**: VACCINES
+ **input**: VACCINES, EVENTS, MEDICINES
 
 **parameters** : concept_sets_of_our_study, ECVM_CDM_tables, ECVM_CDM_codvar, ECVM_CDM_datevar, concept_set_domains, concept_set_domains, concept_set_codes_our_study. 
 
