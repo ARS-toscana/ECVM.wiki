@@ -221,7 +221,7 @@ In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/Co
 
  **output**: D4_persontime_... 
 
-In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime/wiki) is used. The output contains persontime and counts of all outcomes, measured both as narrow and as broad.
+In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime/wiki) is used. The output contains persontime and counts of the levels of covid.
 
 # 08 ANALYSIS: DESCRIPTIVE TABLES AND DASHBOARD TABLES FOR DOSES, COVERAGE, RISK AND BENEFIT
 
