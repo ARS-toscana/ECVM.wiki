@@ -80,19 +80,9 @@ In this step the function CreateFlowchart is used: the selection criteria are ap
 
 In this step the function CreateFlowchart is used: the selection criteria are applied and the study population is selected. A flowchart is created as a byproduct.
 
-# 05 CREATE D3 FOR DOSES AND COVERAGE
+# 05 CREATE STUDY VARIABLES
 
-## [step 05]: create D3 datasets(T2)
-  **input**: D4_study_population, selected_doses
-
-  **parameters**: thisdatasource
-
-  **output**: D3_study_population, D3_Vaccin_cohort, D3_studyweeks, D3_vaxweeks
-
-
-# 06 CREATE STUDY VARIABLES
-
-## [step 06_1]: components (T2.2)
+## [step 05_1]: components (T2.2)
   **input**: concept set datasets of outcomes (narrow and possible), D4_study_population, subpopulations_non_empty
 
   **parameters**: firstYearComponentAnalysis, secondYearComponentAnalysis, OUTCOME_events, this_datasource_has_subpopulations, date_format, datasources_with_specific_algorithms, exclude_meanings_from_OUTCOME
@@ -101,7 +91,7 @@ In this step the function CreateFlowchart is used: the selection criteria are ap
 
 In this step the function [MergeFilterAndCollapse](https://github.com/ARS-toscana/MergeFilterAndCollapse/wiki) is used. All outcomes occurred to the persons in the study population during the study period or during lookback are listed. Moreover, components are created for narrow and possible concept sets, for HOSP and PC meanings. Finally, datasource-tailored algorithms are implemented.
 
-## [step 06_2] : create secondary components (T2.2)
+## [step 05_2] : create secondary components (T2.2)
 
 **input**: concept set datasets involved in secondary components, D4_study_population
 
@@ -109,7 +99,7 @@ In this step the function [MergeFilterAndCollapse](https://github.com/ARS-toscan
 
 **output**: for each secondary component SECCOMP, D3_eventsSecondary_<i>SECCOMP</i>.RData
 
-## [step 06_3] : create events all outcomes (T2)
+## [step 05_3] : create events all outcomes (T2)
 
   **input**: D4_study_population, subpopulations_non_empty, D3_events_OUTCOME_narrow, D3_events_OUTCOME_possible, for all outcomes <i>OUTCOME</i>; conceptsets for CONTROL_events
 
@@ -119,7 +109,7 @@ In this step the function [MergeFilterAndCollapse](https://github.com/ARS-toscan
 
 In this step a list containing all observed outcomes including control outcomes and excluding COVID, and a dataset is created, containing the first occurrence recorded during lookback or during study period of each outcome.
 
-## [step 06_4] : code counts of first occurrence of outcomes in the study population (QC)
+## [step 05_4] : code counts of first occurrence of outcomes in the study population (QC)
 
   **input**: D4_study_population, D3_events_ALL_OUTCOMES
 
@@ -129,7 +119,7 @@ In this step a list containing all observed outcomes including control outcomes 
 
 This step counts the codes occurring during each year of the study period of each outcome. Only the first occurrence of each person is included
 
-## [step 06_5]: apply component strategy (QC)
+## [step 05_5]: apply component strategy (QC)
 
  **input**: D4_study_population, D3_events_<i>OUTCOME</i>_<i>TYPE</i>
 
@@ -139,7 +129,7 @@ This step counts the codes occurring during each year of the study period of eac
 
 In this step outcomes are split in all possible components
 
-## [step 06_6]: covariates at baseline (T2.2)
+## [step 05_6]: covariates at baseline (T2.2)
 
   **input**: D4_study_population, concept set datasets corresponding to COV_conceptssets, plus the six datasets corresponding to the concept sets of the three outcomes CAD, MYOCARD and HF, which are to be used in the covariate CV: "CV","COVCANCER","COVCOPD","COVCKD","COVDIAB","COVOBES","COVSICKLE"
 
@@ -149,7 +139,7 @@ In this step outcomes are split in all possible components
 
 In this step the diagnostic components of the risk factors are created as presence of a diagnostic code during lookback, and added to the study population
 
-## [step 06_7]: Drug Proxy at baseline (T2.2)
+## [step 05_7]: Drug Proxy at baseline (T2.2)
 
   **input**: D4_study_population, concept set datasets in DRUGS_conceptssets ("CV", "COVCOPD", "COVCKD", "COVDIAB")
 
@@ -158,7 +148,7 @@ In this step the diagnostic components of the risk factors are created as presen
 
 In this step for each subject in the study population a the drug proxy component of each risk factor is created: there must be at least 2 records during 365 days of lookback.
 
-## [step 06_8]: baseline characteristics (T2.3) 
+## [step 05_8]: baseline characteristics (T2.3) 
 
   **input**: D4_study_population, D3_study_population_covariates, subpopulations_non_empty
 
@@ -168,7 +158,7 @@ In this step for each subject in the study population a the drug proxy component
 
 In this step few simple covariates (age etc) are added to the study population.
 
-## [step 06_9]: ALL covariates at baseline (T2.3)
+## [step 05_9]: ALL covariates at baseline (T2.3)
 
   **input**: subpopulations_non_empty, D4_study_population, D4_study_population_cov, D3_study_population_DP
 
@@ -178,7 +168,7 @@ In this step few simple covariates (age etc) are added to the study population.
 
 In this step the diagnostic and the drug proxy component of each risk factor are merged into a composite OR, and added to the study population.
 
-## [step 06_10]: components for COVID severity (T2.2) 
+## [step 05_10]: components for COVID severity (T2.2) 
 
   **input**:   D4_study_population.RData, D3_events_COVID_narrow, D3_events_DEATH.RData, covid_registry, COVID_symptoms
   **parameters**: this_datasource_has_subpopulations, subpopulations_non_empty
@@ -186,7 +176,7 @@ In this step the diagnostic and the drug proxy component of each risk factor are
 
 In this step, components to identify occurrence of covid and of its level of severity are computed based on the concept sets COVID_narrow, "COVIDSYMPTOM","ARD_narrow","ARD_possible", and 'MechanicalVent', and possibly on the records of covid registry, if available in the data source
 
-## [step 06_11]: algorithms for COVID severity (T2.3) 
+## [step 05_11]: algorithms for COVID severity (T2.3) 
 
   **input**:   # input: D3_components_covid_severity.RData, D4_study_population.RData
 
@@ -195,6 +185,16 @@ In this step, components to identify occurrence of covid and of its level of sev
   **output**:  D3_algorithm_covid
 
 In this step, the components created in the previous step are combined to obtain levels of covid severity
+
+# 06 CREATE D3 FOR DOSES AND COVERAGE
+
+## [step 06]: create D3 datasets(T2)
+  **input**: D4_study_population, selected_doses
+
+  **parameters**: thisdatasource
+
+  **output**: D3_study_population, D3_Vaccin_cohort, D3_studyweeks, D3_vaxweeks
+
 
 # 07 CREATE D4 FOR DOSES, COVERAGE, RISK AND BENEFIT
 
