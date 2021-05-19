@@ -20,6 +20,24 @@ Each dataset contains the records of the input tables that match the correspondi
 
 In this step the function [CreateSpells](https://github.com/ARS-toscana/CreateSpells) is used. It takes as input a dataset with multiple time windows per unit of observation (OBSERVATION_PERIODS). The output is a datasetof <i>spells</i>, i.e., disjoint periods of time.
 
+## [step 01_3]: create dates from PERSONS (T2.1)  
+ **input**: PERSONS , OBSERVATION_PERIODS 
+
+ **output**:   D3_PERSONS, D3_events_DEATH
+
+In this step birth date and date of death from PERSONS are fixed in case days or months are missing (they are not mandatory variables). Once PERSONS is corrected it is saved as D3_PERSONS. D3_events_DEATH is also created containing date of death
+
+## [step 01_4]: create prompt and itemset datasets (T2.1)  
+ **input**: SURVEY_ID, SURVEY_OBSERVATIONS
+ 
+ **parameters**: ECVM_CDM_EAV_tables_retrieve, ECVM_CDM_datevar_retrieve, dateformat, study_variable_names, itemset_AVpair_our_study_this_datasource
+
+ **output**:   prompt datasets and itemset datasets
+
+In this step, the set of input tables are inspected and a group of datasets is created, each corresponding to a prompt or to a itemset. 
+Each dataset contains the records of the input tables that match the corresponding prompt or itemset.
+
+
 # 02 QUALITY CHECK FOR DOSES
 
 ## [step 02_1]: create quality check criteria (T2)
