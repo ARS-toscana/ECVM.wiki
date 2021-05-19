@@ -119,7 +119,7 @@ In this step the function [MergeFilterAndCollapse](https://github.com/ARS-toscan
 
 In this step a list containing all observed outcomes including control outcomes and excluding COVID, and a dataset is created, containing the first occurrence recorded during lookback or during study period of each outcome.
 
-## [step 05_4] : code counts of first occurrence of outcomes in the study population (QC)
+## [step 06_4] : code counts of first occurrence of outcomes in the study population (QC)
 
   **input**: D4_study_population, D3_events_ALL_OUTCOMES
 
@@ -178,6 +178,23 @@ In this step few simple covariates (age etc) are added to the study population.
 
 In this step the diagnostic and the drug proxy component of each risk factor are merged into a composite OR, and added to the study population.
 
+## [step 06_10]: components for COVID severity (T2.2) 
+
+  **input**:   D4_study_population.RData, D3_events_COVID_narrow, D3_events_DEATH.RData, covid_registry, COVID_symptoms
+  **parameters**: this_datasource_has_subpopulations, subpopulations_non_empty
+  **output**:  D3_components_covid_severity
+
+In this step, components to identify occurrence of covid and of its level of severity are computed based on the concept sets COVID_narrow, "COVIDSYMPTOM","ARD_narrow","ARD_possible", and 'MechanicalVent', and possibly on the records of covid registry, if available in the data source
+
+## [step 06_11]: algorithms for COVID severity (T2.3) 
+
+  **input**:   # input: D3_components_covid_severity.RData, D4_study_population_coprimary_c.RData
+
+  **parameters**: this_datasource_has_subpopulations, subpopulations_non_empty
+
+  **output**:  D3_algorithm_covid
+
+In this step, the components created in the previous step are combined to obtain levels of covid severity
 
 # 07 CREATE D4 FOR DOSES AND COVERAGE
 
