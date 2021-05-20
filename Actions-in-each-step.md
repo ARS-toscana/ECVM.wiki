@@ -213,15 +213,9 @@ In this step, the components created in the previous step are combined to obtain
 
   **output**: D3_study_population, D3_Vaccin_cohort, D3_studyweeks, D3_vaxweeks
 
+# 07 CREATE D4 RISK AND BENEFIT
 
-# 08 CREATE D4 FOR DOSES, COVERAGE, RISK AND BENEFIT
-
-## [step 08_1]: create D4_doses_weeks (T3)
-  **input**: D3_studyweeks
-
-  **output**: D4_doses_weeks
-
-## [step 08_2]: create person time for risks (T3)
+## [step 07_1]: create person time for risks (T3)
 
   **input**: D4_study_population, D3_events_ALL_OUTCOMES
 
@@ -231,7 +225,7 @@ In this step, the components created in the previous step are combined to obtain
 
 In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime/wiki) is used. The output contains persontime and counts of all outcomes, measured both as narrow and as broad.
 
-## [step 08_3]: create person time for benefit (T3)
+## [step 07_2]: create person time for benefit (T3)
 
   **input**: D4_study_population, D3_algorithm_covid
 
@@ -241,10 +235,25 @@ In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/Co
 
 In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime/wiki) is used. The output contains persontime and counts of the levels of covid.
 
+
+# 08 ANALYSIS: DESCRIPTIVE TABLES AND DASHBOARD TABLES FOR DOSES, COVERAGE, RISK AND BENEFIT
+
+## [step 08_1]: create D4_doses_weeks (T3)
+  **input**: D3_studyweeks
+
+  **output**: D4_doses_weeks
+
+## [step 08_2]: create descriptive tables (T4)
+  **input**: D3_study_population, D3_Vaccin_cohort
+
+## [step 08_3]: create dashboard tables for doses and coverage (T4)
+  **input**: D3_vaxweeks, D3_Vaccin_cohort, D4_study_source_population
+
+  **output**: DOSES_BIRTHCOHORTS, COVERAGE_BIRTHCOHORTS, HTML_DOSES_BIRTHCOHORTS_description, HTML_COVERAGE_BIRTHCOHORTS_description
+
 # 09 ANALYSIS: DESCRIPTIVE TABLES AND DASHBOARD TABLES FOR DOSES, COVERAGE, RISK AND BENEFIT
 
-## [step 09_1]: create descriptive tables (T4)
-  **input**: D3_study_population, D3_Vaccin_cohort
+
 
   **output**: D4_descriptive_dataset_age_studystart, D4_descriptive_dataset_ageband_studystart, D4_descriptive_dataset_sex_studystart, D4_followup_fromstudystart, D4_descriptive_dataset_age_vax1, D4_descriptive_dataset_ageband_vax, D4_descriptive_dataset_sex_vaccination, D4_followup_from_vax, D4_distance_doses
 
@@ -255,4 +264,4 @@ In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/Co
 
 ## [step 09_3]: create dashboard tables for risk and benefit (T4)
 
-# 10 QUALITY CHECKS: ...
+# 9 QUALITY CHECKS: ...
