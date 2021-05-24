@@ -10,7 +10,6 @@ This page described the data models of such datasets. Datasets are divided into 
 <ul>
 <li> flowcharts: 
    <ul>
-    <li> <a href="#table_QC_dose_derived">table_QC_dose_derived</li>
     <li> <a href="#Flowchart_basic ">Flowchart_basic_exclusion_criteria </li>
     <li> <a href="#Flowchart ">Flowchart_exclusion_criteria </li>
     <li> <a href="#Flowchart_QC_criteria">Flowchart_QC_criteria</li>
@@ -38,6 +37,7 @@ This page described the data models of such datasets. Datasets are divided into 
 
 <li> Data Model for doses of vaccination: 
    <ul>
+     <li> <a href="#table_QC_dose_derived">table_QC_dose_derived</li>
      <li> <a href="#doses_weeks">D4_doses_weeks</li>
      <li> <a href="#distance_doses">D4_distance_doses</li>
    </ul>
