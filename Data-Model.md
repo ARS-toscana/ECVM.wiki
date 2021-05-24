@@ -1175,6 +1175,7 @@ In this table, all combinations of narrow and meaning in the study population ar
 
 
 
+<a href="#list"> Back to list </a>
 
 
 
