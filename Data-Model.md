@@ -1,5 +1,5 @@
 The ECVM script is composed of multiple steps. In each step, one or more datasets are required as input and one or more new datasets are produced as output. HTML files for immediate checks are also produced
-This page described the data models of such datasets. Datasets are divided into three groups: 
+This page described the data models of such datasets. Datasets are divided into three <a name="list">groups</a>: 
 
 * [datasets to be exported](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#export_list): datasets and csv
 * [main datasets](https://github.com/ARS-toscana/ECVM/wiki/Data-Model#main_list): individual-level observations on PERSONS and on the study populations
@@ -131,7 +131,7 @@ This page described the data models of such datasets. Datasets are divided into 
 |     birth_cohort       |     Classification   of birth year                                                                    |     <1940<br> 1940-1949<br> 1950-1959<br> 1960-1969<br> 1970-1979<br> 1980-1989<br> 1990+     all_birth   cohorts: any age    |                                                                                            |
 |     N                  |     number of doses   administered in this week for this vaccine manufacturer in this birth cohort    |     int                                                                                                                       |                                                                                            |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -151,7 +151,7 @@ This page described the data models of such datasets. Datasets are divided into 
 |     riskfactor         |                                                                                                                            |     "COVCANCER":   cancer<br> "COVCOPD":   Chronic obstructive pulmonary disease<br> "COVHIV":   HIV<br> "COVCKD":   chronic kidney disease<br> "COVDIAB":   diabetes<br> "COVOBES":   severe obesity<br> "COVSICKLE":   Sickle disease<br> “IMMUNOSUPPR”:   users of immunosuppressants<br> all_risk_factors:   any risk factor    |                                                                                            |
 |     N                  |     number of doses   administered in this week for this vaccine manufacturer in the population   with this risk factor    |     int                                                                                                                                                                                                                                                                                                                             |                                                                                            |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -171,7 +171,7 @@ This page described the data models of such datasets. Datasets are divided into 
 |     percentage         |     percentage of   persons with a record of that dose before or during this week, computed as   specified in the protocol    |     int in [0,100]                                                                                                            |                                                                                            |
 
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -191,7 +191,7 @@ This page described the data models of such datasets. Datasets are divided into 
 |     riskfactor         |                                                                                                                               |     "COVCANCER":   cancer<br> "COVCOPD":   Chronic obstructive pulmonary disease<br> "COVHIV":   HIV<br> "COVCKD":   chronic kidney disease<br> "COVDIAB":   diabetes<br> "COVOBES":   severe obesity<br> "COVSICKLE":   Sickle disease<br> “IMMUNOSUPPR”:   users of immunosuppressants<br> all_risk_factors:   any risk factor    |                                                                                            |
 |     percentage         |     percentage of   persons with a record of that dose before or during this week, computed as   specified in the protocol    |     int in [0,100]                                                                                                                                                                                                                                                                                                                  |                                                                                            |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -214,7 +214,7 @@ This page described the data models of such datasets. Datasets are divided into 
 |     lb                 |     lower 95%   confidence interval  bound for the IR                                                                                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                                                                                                                                        |
 |     ub                 |     upper 95%   confidence interval  bound for the IR                                                                                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                                                                                                                                        |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -237,7 +237,7 @@ This page described the data models of such datasets. Datasets are divided into 
 |     lb                        |     lower 95%   confidence interval  bound for the IR                                                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                                                                                                                                        |
 |     ub                        |     upper 95%   confidence interval  bound for the IR                                                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                                                                                                                                        |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -260,7 +260,7 @@ This page described the data models of such datasets. Datasets are divided into 
 |     lb                        |     lower 95%   confidence interval  bound for the IR                                                                                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                                                                                                                                        |
 |     ub                        |     upper 95%   confidence interval  bound for the IR                                                                                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                                                                                                                                        |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -283,7 +283,7 @@ This page described the data models of such datasets. Datasets are divided into 
 |     lb                 |     lower 95%   confidence interval  bound for the IR                                                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                        |
 |     ub                 |     upper 95%   confidence interval  bound for the IR                                                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                        |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -307,7 +307,7 @@ This page described the data models of such datasets. Datasets are divided into 
 |     lb              |     lower 95%   confidence interval  bound for the IR                                                                                |                                                                                                                                                                                  |                                                                                                                                                                        |
 |     ub              |     upper 95%   confidence interval  bound for the IR                                                                                |                                                                                                                                                                                  |                                                                                                                                                                        |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -331,7 +331,7 @@ This page described the data models of such datasets. Datasets are divided into 
 |     lb            |     lower 95% confidence interval  bound for the IR                                                                                                     |                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                        |
 |     ub            |     upper 95% confidence interval  bound for the IR                                                                                                     |                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                        |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -355,7 +355,7 @@ This page described the data models of such datasets. Datasets are divided into 
 |     ub                        |     upper 95%   confidence interval  bound for the IR                                                                            |                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                        |
 
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -451,7 +451,7 @@ This page described the data models of such datasets. Datasets are divided into 
 
 
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -473,7 +473,7 @@ The **unit of observation** of this table is all the persons that have an observ
 |     Start_follow_up   (start_lookback)    |     study_entry_date – 365 days                                                                                                                                        |                  |                           |                 |
 |     study_exit_date                       |     minimum between exit_spell_category ( overlapping   spell), date of death, end of study period, and recommended end date or date_creation  (both in cdm_source)    |     date         |     yyyymmdd              |                 |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -526,7 +526,7 @@ The **unit of observation** of this table is all persons in D3_study_source_popu
 <br>
 * risk_factor may be equal to: cancer, diabetes, obesity, cardiovascular disease, chronic lung disease, chronic kidney disease, hiv, or sickle cell disease.
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -564,6 +564,7 @@ The **unit of observation** of this table is all persons in D3_study_source_popu
 
 *risk_factor may be equal to: cancer, diabetes, obesity, cardiovascular disease, chronic lung disease, chronic kidney disease, hiv, or sickle cell disease.
 
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -588,7 +589,7 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 |     Month                   |     Calendar Month                                                      |                |                                                                                                                                                                                                                             |                                                           |
 
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -609,6 +610,7 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 | no_observation_period_including_ _study_start |                                       |                   |          |
 
 
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -630,7 +632,7 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 |     N                                                    |                    |                                      |     number of   persons in this combination of the criteria    |
 
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -646,7 +648,7 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 |---------------------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
 | person_id           | All subjects in D4_study_source_population |                                                                                                               |                                                                                                          |
 | insufficient_run_in | Less than 365 days of lookback, at January 2020, or if they are born during 365 days of lookback. (1/1/2020- op_start_date_max)<365|  | this criterion does not apply to persons whose observation period of interest starts with the birth date |
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -662,6 +664,7 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 | A_ insufficient_run_in |             | 0 = excluded 1 = included |                                                      |
 | N                      |             |                           | number of person in this combination of the criteria |
 
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -685,6 +688,7 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 |    I_qc_3_date|  Reverse chronological order for dose number  |     0 = excluded<br/>1 = included    |        |
 |     N                                                    |        number of   persons in this combination of the criteria      |       |         |
 
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -717,6 +721,7 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 | R_study_end_before_vax |             | 0 = excluded<br/>1 = included |                         |
 |     N                                                    |        number of   persons in this combination of the criteria      |       |         |
 
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -740,6 +745,7 @@ Descriptive of age at January 1, 2020, from all the D3 study_population.
 |     Age_min       |     Age at   January 1, 2020, minimum of distribution                                                           |     Numeric (in   years), 2 decimals     |                 |
 |     Age_max       |     Age at   January 1, 2020, maximum of distribution                                                           |     Numeric (in   years), 2 decimals     |                 |
 
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -764,6 +770,7 @@ Counts of age bands at study entry date, for the D3_study population.
 |     AgeCat_7079    |     Number of   subjects    |     integer                              |                 |
 |     Agecat_80+     |     Number of   subjects    |     integer                              |                 |
 
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -782,6 +789,7 @@ Counts of age bands at study entry date, for the D3_study population.
 |     Sex_male      |     Number of   subjects    |     integer                              |                 |
 |     Sex_female    |     Number of   subjects    |     integer                              |                 |
 
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -802,7 +810,7 @@ For each COVARIATE at 1/1/2020 in D3_study population.
 |     risk_factor           |     CV Cancer CLD HIV CKD Diabetes Obesity Sicklecell ;    |     integer                              |     Sum   yes    |
 |     immunosuppressants    |     proxy   drug prior to date_vax1                        |     integer                              |     Sum   yes    |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -834,7 +842,7 @@ From D3_study_population.
 
 
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -861,7 +869,7 @@ Descriptive of age at study_entry_date for all the D3_Vaccin_cohort.
 |     Age_max          |     Age at   date_vax1, maximum of distribution                                                                |     Integer                                                                                                                                                                         |                 |
 
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -887,7 +895,7 @@ Counts of age bands at study_entry_date, for the D3_Vaccin_cohort.
 |     AgeCat_7079    |     Number of   subjects start vaccination age_vax1 70-79    |     Integer                                                   |                 |
 |     Agecat_80+     |     Number of subjects   start vaccination age_vax1 80+      |     Integer                                                   |                 |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -907,7 +915,7 @@ Counts of age bands at January 1, 2020, for the D3_study population.
 |     Sex_male      |     Number of   subjects     |     Number,   integer                                         |                 |
 |     Sex_female    |     Number of   subjects     |     Number,   integer                                         |                 |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -927,6 +935,7 @@ Occurrences of covariates at start vaccination, FROM D3_vaccin_cohort.
 |     risk_factor           |     CV Cancer CLD HIV CKD Diabetes Obesity   Sicklecell ;    |     integer                                                   |     Sum yes     |
 |     immunosuppressants    |     proxy drug prior to date_vax1                            |     integer                                                   |     Sum yes     |
 
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -966,7 +975,7 @@ D3_vaccin_cohort.
 |     Followup_80         |     Follow_up days population 80 years of age and older   at January 1st  2020    |     Numeric                              |     Days from   vax2age   80 and older                  |
 
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -993,6 +1002,8 @@ Risk factors measured at date of first vaccination.
 | Dose                | dose number         | 0= no dose <br> 1=dose1	<br> 2=dose2 <br> UNK=unknown                                       |          |
 | Type_vax1           | Type vaccine dose 1 | Pfizer<br> Moderna<br> AZ<br> Janssen<br> Unknown                                             |          |
 | Type_vax2           | Type vaccine dose 2 | Pfizer<br> Moderna<br> AZ<br> Janssen<br> Unknown                                             |          |
+
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -1015,6 +1026,7 @@ Risk factors measured at date of first vaccination.
 |    Concordant first doses| Dose 1 -> Derived Dose 1 |      |         |
 |    Concordant second doses |  Dose 2 -> Derived Dose 2 |      |        |
 
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -1042,7 +1054,7 @@ Use D3_vaccin_cohort.
 
 
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -1059,7 +1071,7 @@ Based on population in PERSONS. This table allows inspecting the specific code a
 |-------------------|-------------|---------------------------------------------------|-----------------|----------------|
 |                   |             |     ICD9CM, ICD10CM,   Read, SNOMED, ICPC, ATC    |                 |                |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -1076,6 +1088,7 @@ Based on population in D3_study_population, only count first events. This table 
 |-------------|-------------|----------------------------------------------|-------------------------|----------------|
 |             |             |     ICD9CM, ICD10CM,   Read, SNOMED, ICPC    |                         |                |
 
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -1097,7 +1110,7 @@ In this table, all combinations of narrow and meaning in the study population ar
 
 
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -1128,7 +1141,7 @@ In this table, all combinations of narrow and meaning in the study population ar
 | lb_COVID_L4plus      | lower 95% confidence interval bound for the IR   | float                                                                                                                  |          |
 | ub_COVID_L4plus      | upper 95% confidence interval bound for the IR   | float                                                                                                                  |          |
 
-
+<a href="#list"> Back to list </a>
 <br>
 <br>
 <br>
