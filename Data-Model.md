@@ -12,6 +12,8 @@ This page described the data models of such datasets. Datasets are divided into 
    <ul>
     <li> <a href="#Flowchart_basic ">Flowchart_basic_exclusion_criteria </li>
     <li> <a href="#Flowchart ">Flowchart_exclusion_criteria </li>
+    <li> <a href="#Flowchart_QC_criteria">Flowchart_QC_criteria</li>
+    <li> <a href="#Flowchart_doses">Flowchart_doses</li>
    </ul>
 <li> Data model for descriptives study population: 
    <ul>
@@ -652,7 +654,60 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 | A_ insufficient_run_in |             | 0 = excluded 1 = included |                                                      |
 | N                      |             |                           | number of person in this combination of the criteria |
 
+<br>
+<br>
+<br>
+<a name="Flowchart_QC_criteria"></a><hr />
+<br>
+<br>
+<br>
 
+## Flowchart_QC_criteria
+
+|     Name                                         |     Description    |     Format/Vocabulary                |     Comments                                                   |
+|--------------------------------------|--------------------|-------------------------|-----------------------------------|
+|  A_qc_dupl | Records with same person_id, vx_dose, date and vx_manufacturer |  0 = excluded<br/>1 = included |   |
+|     B_qc_1_date    |  Missing both vx_admin_date and vx_record_date |     0 = excluded<br/>1 = included    |         |
+|    C_qc_2_date   |  Date before start_COVID_vaccination_date (01_parameters_program) |  0 = excluded<br/>1 = included   |     |
+|     D_qc_1_dose     |  Missing dose number  |     0 = excluded<br/>1 = included    |     |
+|    E_qc_2_dose    |  Dose number greater than 2                  |     0 = excluded<br/>1 = included    |       |
+|F_qc_manufacturer| Records with same person_id, vx_dose and date but different manufacturer | 0 = excluded<br/>1 = included||
+|    G_qc_mult_date_for_dose | Multiple dates for the same dose number |     0 = excluded<br/>1 = included    |     |
+|    H_qc_mult_dose_for_date | Multiple doses at the same date |     0 = excluded<br/>1 = included    |         |
+|    I_qc_3_date|  Reverse chronological order for dose number  |     0 = excluded<br/>1 = included    |        |
+|     N                                                    |        number of   persons in this combination of the criteria      |       |         |
+
+<br>
+<br>
+<br>
+<a name="Flowchart_doses"></a><hr />
+<br>
+<br>
+<br>
+
+## Flowchart_doses
+
+|     Name                                         |     Description    |     Format/Vocabulary                |     Comments                                                   |
+|--------------------------------------|--------------------|-------------------------|-----------------------------------|
+|  A_qc_dupl | Records with same person_id, vx_dose, date and vx_manufacturer |  0 = excluded<br/>1 = included |   |
+|     B_qc_1_date    |  Missing both vx_admin_date and vx_record_date |     0 = excluded<br/>1 = included    |         |
+|    C_qc_2_date   |  Date before start_COVID_vaccination_date (01_parameters_program) |  0 = excluded<br/>1 = included   |     |
+|     D_qc_1_dose     |  Missing dose number  |     0 = excluded<br/>1 = included    |     |
+|    E_qc_2_dose    |  Dose number greater than 2                  |     0 = excluded<br/>1 = included    |       |
+|F_qc_manufacturer| Records with same person_id, vx_dose and date but different manufacturer | 0 = excluded<br/>1 = included||
+|    G_qc_mult_date_for_dose | Multiple dates for the same dose number |     0 = excluded<br/>1 = included    |     |
+|    H_qc_mult_dose_for_date | Multiple doses at the same date |     0 = excluded<br/>1 = included    |         |
+|    I_qc_3_date|  Reverse chronological order for dose number  |     0 = excluded<br/>1 = included    |        |
+|     J_dose_not_in_persons   |  No linkage from VACCINES to D3_Persons  | 0 = excluded<br/>1 = included   |        |
+|     K_birth_date_absurd                              |                    |     0 = excluded<br/>1 = included    |                     |
+|     L_no_observation_period                              |                    |     0 = excluded<br/>1 = included    |                             |
+|     M_death_before_study_entry                        |                    |     0 = excluded<br/>1 = included    |                                |
+|     N_no_observation_period_including_study_start    |                    |     0 = excluded<br/>1 = included    |                                |
+| O_insufficient_run_in |             | 0 = excluded<br/>1 = included |                         |
+| P_death_before_vax |             | 0 = excluded<br/>1 = included |                         |
+| Q_exit_spell_before_vax |             | 0 = excluded<br/>1 = included |                         |
+| R_study_end_before_vax |             | 0 = excluded<br/>1 = included |                         |
+|     N                                                    |        number of   persons in this combination of the criteria      |       |         |
 
 <br>
 <br>
