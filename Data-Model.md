@@ -582,27 +582,6 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 |     Month                   |     Calendar Month                                                      |                |                                                                                                                                                                                                                             |                                                           |
 
 
-<br>
-<br>
-<br>
-<a name="table_QC_dose_derived"></a><hr />
-<br>
-<br>
-<br>
-
-## table_QC_dose_derived
-
-|     Name                                         |     Description    |     Format/Vocabulary                |     Comments                                                   |
-|--------------------------------------|--------------------|-------------------------|-----------------------------------|
-|  Datasource | Datasource of the data |    |   |
-|     N or % |  Integer or percentage w.r.t. total  |       |         |
-|    Number of doses   |  Total number of doses   |   |     |
-|     Missing first doses |  Missing -> Derived Dose 1 |        |     |
-|    Missing second doses |  Missing -> Derived Dose 2 |      |       |
-|    Discordant first to second | Dose 1 -> Derived Dose 2 |      |       |
-|    Discordant second to first | Dose 2 -> Derived Dose 1 |      |     |
-|    Concordant first doses| Dose 1 -> Derived Dose 1 |      |         |
-|    Concordant second doses |  Dose 2 -> Derived Dose 2 |      |        |
 
 <br>
 <br>
@@ -1000,6 +979,28 @@ Risk factors measured at date of first vaccination.
 |     Datasource                           |     year          |     Week number    |     Birthcohort   persons                                                                          |     Sex                |     At_Risk           |     Dose                                   |     Type_vax1                                            |     Type_vax2                                            |     Number of   persons present in week    |     Number of   doses in week    |
 |------------------------------------------|-------------------|--------------------|----------------------------------------------------------------------------------------------------|------------------------|-----------------------|--------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|--------------------------------------------|----------------------------------|
 |     ARS <br> BIFAP <br> PHARMP <br> CPRD    |     2020, 2021    |     0, 1, 2,..     |     <1940 <br> 1940-1949 <br> 1950-1959 <br> 1960-1969 <br> 1970-1979 <br> 1980-1989 <br> 1990+          |     Male <br> Female    |     0=no <br> 1=yes    |     1=dose1 <br> 2=dose2 <br> UNK=unknown    |     Pfizer <br> Moderna <br> AZ <br> Janssen <br> Unknown    |     Pfizer <br> Moderna <br> AZ <br> Janssen <br> Unknown    |                                            |                                  |
+
+<br>
+<br>
+<br>
+<a name="table_QC_dose_derived"></a><hr />
+<br>
+<br>
+<br>
+
+## table_QC_dose_derived
+
+|     Name                                         |     Description    |     Format/Vocabulary                |     Comments                                                   |
+|--------------------------------------|--------------------|-------------------------|-----------------------------------|
+|  Datasource | Datasource of the data |    |   |
+|     N or % |  Integer or percentage w.r.t. total  |       |         |
+|    Number of doses   |  Total number of doses   |   |     |
+|     Missing first doses |  Missing -> Derived Dose 1 |        |     |
+|    Missing second doses |  Missing -> Derived Dose 2 |      |       |
+|    Discordant first to second | Dose 1 -> Derived Dose 2 |      |       |
+|    Discordant second to first | Dose 2 -> Derived Dose 1 |      |     |
+|    Concordant first doses| Dose 1 -> Derived Dose 1 |      |         |
+|    Concordant second doses |  Dose 2 -> Derived Dose 2 |      |        |
 
 <br>
 <br>
