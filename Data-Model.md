@@ -52,6 +52,13 @@ This page described the data models of such datasets. Datasets are divided into 
 
 <li> IR benefits : 
    <ul>
+     <li> <a href="#D4_persontime_benefit_week">D4_persontime_benefit_week</li>
+     <li> <a href="#D4_persontime_benefit_year">D4_persontime_benefit_year</li>
+   </ul>
+</li>
+
+<li> PersonTime benefits : 
+   <ul>
      <li> <a href="#D4_IR_benefit_fup">D4_IR_benefit_fup</li>
      <li> <a href="#D4_IR_benefit_week">D4_IR_benefit_week</li>
    </ul>
@@ -1176,10 +1183,69 @@ In this table, all combinations of narrow and meaning in the study population ar
 
 
 <a href="#list"> Back to list </a>
+<br>
+<br>
+<br>
+<a name="D4_persontime_benefit_week"></a><hr />
+<br>
+<br>
+<br>
+
+## D4_persontime_benefit_week
+
+
+
+| Name                     | Description     | Format/Vocabulary                                                                                                      | Comments |
+|--------------------------|-----------------|------------------------------------------------------------------------------------------------------------------------|----------|
+| sex                      |                 | 0 = Female <br> 1 =  Male                                                                                              |          |
+| Birthcohort_persons      |                 | <1940 <br> 1940-1949   <br> 1950-1959<br>    1960-1969 <br> 1970-1979 <br> 1980-1989<br>  1990+ <br> all_birth_cohorts |          |
+| Dose                     |                 | 0 = no dose  <br> 1= dose 1 <br> 2= dose 2                                                                             |          |
+| type_vax                 | type of vaccine | Pfizer <br> Moderna <br>   AstraZeneca                                                                                 |          |
+| week                     |                 | date                                                                                                                   |          |
+| Persontime               |                 | integer                                                                                                                |          |
+| Persontime_COVID_L1plus  |                 | integer                                                                                                                |          |
+| Persontime_COVID_L2plus  |                 | integer                                                                                                                |          |
+| Persontime_COVID_L3plus  |                 | integer                                                                                                                |          |
+| Persontime_COVID_L4plus  |                 | integer                                                                                                                |          |
+| COVID_L1plus_b           |                 | integer                                                                                                                |          |
+| COVID_L2plus_b           |                 | integer                                                                                                                |          |
+| COVID_L3plus_b           |                 | integer                                                                                                                |          |
+| COVID_L4plus_b           |                 | integer                                                                                                                |          |
 
 
 
 
 
+
+
+
+
+<a href="#list"> Back to list </a>
+<br>
+<br>
+<br>
+<a name="D4_persontime_benefit_year"></a><hr />
+<br>
+<br>
+<br>
+
+## D4_persontime_benefit_year
+| Name                     | Description     | Format/Vocabulary                                                                                                      | Comments |
+|--------------------------|-----------------|------------------------------------------------------------------------------------------------------------------------|----------|
+| sex                      |                 | 0 = Female <br> 1 =  Male                                                                                              |          |
+| Birthcohort_persons      |                 | <1940 <br> 1940-1949   <br> 1950-1959<br>    1960-1969 <br> 1970-1979 <br> 1980-1989<br>  1990+ <br> all_birth_cohorts |          |
+| type_vax                 | type of vaccine | Pfizer <br> Moderna <br>   AstraZeneca                                                                                 |          |
+| week_fup                 |                 | integer                                                                                                                |          |
+| Persontime               |                 | integer                                                                                                                |          |
+| Persontime_COVID_L1plus  |                 | integer                                                                                                                |          |
+| Persontime_COVID_L2plus  |                 | integer                                                                                                                |          |
+| Persontime_COVID_L3plus  |                 | integer                                                                                                                |          |
+| Persontime_COVID_L4plus  |                 | integer                                                                                                                |          |
+| COVID_L1plus_b           |                 | integer                                                                                                                |          |
+| COVID_L2plus_b           |                 | integer                                                                                                                |          |
+| COVID_L3plus_b           |                 | integer                                                                                                                |          |
+| COVID_L4plus_b           |                 | integer                                                                                                                |          |
+
+<a href="#list"> Back to list </a>
 
 
