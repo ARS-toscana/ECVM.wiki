@@ -10,6 +10,7 @@ This page described the data models of such datasets. Datasets are divided into 
 <ul>
 <li> flowcharts: 
    <ul>
+    <li> <a href="#table_QC_dose_derived">table_QC_dose_derived</li>
     <li> <a href="#Flowchart_basic ">Flowchart_basic_exclusion_criteria </li>
     <li> <a href="#Flowchart ">Flowchart_exclusion_criteria </li>
     <li> <a href="#Flowchart_QC_criteria">Flowchart_QC_criteria</li>
@@ -580,6 +581,28 @@ Observations: one per week since date_vax_1 to study_exit_date (including partia
 |     Week_                   |     Weeks since vax dose                                                |     integer    |     <1 =’0-1’     <2 >1=’1-2’     etc                                                                                                                                                                                       |     floor(study_exit_date_vax dose-date_vax dose)/7       |
 |     Month                   |     Calendar Month                                                      |                |                                                                                                                                                                                                                             |                                                           |
 
+
+<br>
+<br>
+<br>
+<a name="table_QC_dose_derived"></a><hr />
+<br>
+<br>
+<br>
+
+## table_QC_dose_derived
+
+|     Name                                         |     Description    |     Format/Vocabulary                |     Comments                                                   |
+|--------------------------------------|--------------------|-------------------------|-----------------------------------|
+|  Datasource | Datasource of the data |    |   |
+|     N or % |  Integer or percentage w.r.t. total  |       |         |
+|    Number of doses   |  Total number of doses   |   |     |
+|     Missing first doses |  Missing -> Derived Dose 1 |        |     |
+|    Missing second doses |  Missing -> Derived Dose 2 |      |       |
+|    Discordant first to second | Dose 1 -> Derived Dose 2 |      |       |
+|    Discordant second to first | Dose 2 -> Derived Dose 1 |      |     |
+|    Concordant first doses| Dose 1 -> Derived Dose 1 |      |         |
+|    Concordant second doses |  Dose 2 -> Derived Dose 2 |      |        |
 
 <br>
 <br>
