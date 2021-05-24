@@ -976,17 +976,17 @@ From D3_vaxweeks.
 Fully stratified table by datasource, year, weeknumber, birthcat, sex, at_risk, dose, type_vax1, type_vax2,  with sum of persons and sum of doses 
 Risk factors measured at date of first vaccination.
 
-| Name                | Description         | Format/Vocabulary                                                                             |
-|---------------------|---------------------|-----------------------------------------------------------------------------------------------|
-| Datasource          |                     | ARS <br> BIFAP <br> CPRD <br> PHARMO                                                          |
-| year                |                     | 2020, 2021                                                                                    |
-| Week number         |                     | "01-01-2020" ,    "08-01-2020", …                                                             |
-| Birthcohort persons |                     | <1940 <br> 1940-1949 <br> 1950-1959<br>  1960-1969 <br> 1970-1979 <br>   1980-1989<br>  1990+ |
-| Sex                 |                     | 0 = Female <br> 1 =  Male                                                                     |
-| At_Risk             |                     | 0 = no <br> 1 = yes                                                                           |
-| Dose                | dose number         | 0= no dose <br> 1=dose1	<br> 2=dose2 <br> UNK=unknown                                       |
-| Type_vax1           | Type vaccine dose 1 | Pfizer<br> Moderna<br> AZ<br> Janssen<br> Unknown                                             |
-| Type_vax2           | Type vaccine dose 2 | Pfizer<br> Moderna<br> AZ<br> Janssen<br> Unknown                                             |
+| Name                | Description         | Format/Vocabulary                                                                             | Comments |
+|---------------------|---------------------|-----------------------------------------------------------------------------------------------|----------|
+| Datasource          |                     | ARS <br> BIFAP <br> CPRD <br> PHARMO                                                          |          |
+| year                |                     | 2020, 2021                                                                                    |          |
+| Week number         |                     | "01-01-2020" ,    "08-01-2020", …                                                             |          |
+| Birthcohort persons |                     | <1940 <br> 1940-1949 <br> 1950-1959<br>  1960-1969 <br> 1970-1979 <br>   1980-1989<br>  1990+ |          |
+| Sex                 |                     | 0 = Female <br> 1 =  Male                                                                     |          |
+| At_Risk             |                     | 0 = no <br> 1 = yes                                                                           |          |
+| Dose                | dose number         | 0= no dose <br> 1=dose1	<br> 2=dose2 <br> UNK=unknown                                       |          |
+| Type_vax1           | Type vaccine dose 1 | Pfizer<br> Moderna<br> AZ<br> Janssen<br> Unknown                                             |          |
+| Type_vax2           | Type vaccine dose 2 | Pfizer<br> Moderna<br> AZ<br> Janssen<br> Unknown                                             |          |
 <br>
 <br>
 <br>
