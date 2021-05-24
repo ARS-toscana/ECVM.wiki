@@ -50,14 +50,14 @@ This page described the data models of such datasets. Datasets are divided into 
    </ul>
 </li>
 
-<li> IR benefits : 
+<li> PersonTime benefits: 
    <ul>
      <li> <a href="#D4_persontime_benefit_week">D4_persontime_benefit_week</li>
      <li> <a href="#D4_persontime_benefit_year">D4_persontime_benefit_year</li>
    </ul>
 </li>
 
-<li> PersonTime benefits : 
+<li>  IR benefits: 
    <ul>
      <li> <a href="#D4_IR_benefit_fup">D4_IR_benefit_fup</li>
      <li> <a href="#D4_IR_benefit_week">D4_IR_benefit_week</li>
