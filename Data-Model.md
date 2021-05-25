@@ -1135,18 +1135,18 @@ In this table, all combinations of narrow and meaning in the study population ar
 | Birthcohort_persons  |                                                  | <1940 <br> 1940-1949   <br> 1950-1959<br>    1960-1969 <br> 1970-1979 <br> 1980-1989<br>  1990+ <br> all_birth_cohorts |          |
 | type_vax             | type of vaccine                                  | Pfizer <br> Moderna <br> AstraZeneca                                                                                   |          |
 | week_fup             | weeks of follow up                               | integer                                                                                                                |          |
-| IR_COVID_L1plus      | incidence rate                                   | float                                                                                                                  |          |
-| lb_COVID_L1plus      | lower 95%   confidence interval bound for the IR | float                                                                                                                  |          |
-| ub_COVID_L1plus      | upper 95%   confidence interval bound for the IR | float                                                                                                                  |          |
-| IR_COVID_L2plus      | incidence rate                                   | float                                                                                                                  |          |
-| lb_COVID_L2plus      | lower 95% confidence interval bound for the IR   | float                                                                                                                  |          |
-| ub_COVID_L2plus      | upper 95% confidence interval bound for the IR   | float                                                                                                                  |          |
-| IR_COVID_L3plus      | incidence rate                                   | float                                                                                                                  |          |
-| lb_COVID_L3plus      | lower 95% confidence interval bound for the IR   | float                                                                                                                  |          |
-| ub_COVID_L3plus      | upper 95%   confidence interval bound for the IR | float                                                                                                                  |          |
-| IR_COVID_L4plus      | incidence rate                                   | float                                                                                                                  |          |
-| lb_COVID_L4plus      | lower 95% confidence interval bound for the IR   | float                                                                                                                  |          |
-| ub_COVID_L4plus      | upper 95% confidence interval bound for the IR   | float                                                                                                                  |          |
+| IR_COVID_L1plus      | incidence rate                                   | float                                                                                                                  |      L1 = any recording of COVID-19    |
+| lb_COVID_L1plus      | lower 95%   confidence interval bound for the IR | float                                                                                                                  |   L1 = any recording of COVID-19       |
+| ub_COVID_L1plus      | upper 95%   confidence interval bound for the IR | float                                                                                                                  |      L1 = any recording of COVID-19    |
+| IR_COVID_L2plus      | incidence rate                                   | float                                                                                                                  |     L2 = any recording in COVID - registry     |
+| lb_COVID_L2plus      | lower 95% confidence interval bound for the IR   | float                                                                                                                  |     L2 = any recording in COVID - registry     |
+| ub_COVID_L2plus      | upper 95% confidence interval bound for the IR   | float                                                                                                                  |     L2 = any recording in COVID - registry     |
+| IR_COVID_L3plus      | incidence rate                                   | float                                                                                                                  |L3 = hospitalisation for COVID-19|
+| lb_COVID_L3plus      | lower 95% confidence interval bound for the IR   | float                                                                                                                  |      L3 = hospitalisation for COVID-19    |
+| ub_COVID_L3plus      | upper 95%   confidence interval bound for the IR | float                                                                                                                  |     L3 = hospitalisation for COVID-19     |
+| IR_COVID_L4plus      | incidence rate                                   | float                                                                                                                  |L4 = death due to COVID-19 |
+| lb_COVID_L4plus      | lower 95% confidence interval bound for the IR   | float                                                                                                                  |      L4 = death due to COVID-19 |
+| ub_COVID_L4plus      | upper 95% confidence interval bound for the IR   | float                                                                                                                  |     L4 = death due to COVID-19     |
 
 <a href="#list"> Back to list </a>
 <br>
