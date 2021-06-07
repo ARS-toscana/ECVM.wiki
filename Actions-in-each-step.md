@@ -32,7 +32,7 @@ In this step birth date and date of death from PERSONS are fixed in case days or
  
  **parameters**: ECVM_CDM_EAV_tables_retrieve, ECVM_CDM_datevar_retrieve, dateformat, study_variable_names, itemset_AVpair_our_study_this_datasource
 
- **output**:   prompt datasets and itemset datasets
+ **output**:   datasets
 
 In this step, the set of input tables are inspected and a group of datasets is created, each corresponding to a prompt or to a itemset. 
 Each dataset contains the records of the input tables that match the corresponding prompt or itemset.
