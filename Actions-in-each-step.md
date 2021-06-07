@@ -82,7 +82,7 @@ Each dataset contains the records of the input tables that match the correspondi
 
   **parameters** : this_datasource_has_subpopulations, subpopulations,
 
-  **output**: Flowchart_exclusion_criteria,  D4_study_population (data model), D4_study_source_population
+  **output**: Flowchart_exclusion_criteria, Flowchart_basic_exclusion_criteria, D4_study_population (data model), D4_study_source_population
 
   **output parameters**: subpopulations_non_empty
 
