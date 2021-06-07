@@ -207,11 +207,11 @@ In this step, the components created in the previous step are combined to obtain
 # 06 CREATE D3 FOR DOSES AND COVERAGE
 
 ## [step 06]: create D3 datasets(T2)
-  **input**: D4_study_population, selected_doses
+  **input**: D4_study_population, selected_doses, D3_outcomes_covid
 
   **parameters**: thisdatasource
 
-  **output**: D3_study_population, D3_Vaccin_cohort, D3_studyweeks, D3_vaxweeks
+  **output**: D3_study_population, D3_Vaccin_cohort, D3_studyweeks, D3_vaxweeks, D3_vaxweeks_including_not_vaccinated
 
 # 07 CREATE D4 RISK AND BENEFIT
 
@@ -294,13 +294,17 @@ Calculate the incidence rates for birth cohorts and risk factors datasets for bo
   **output**: D4_doses_weeks
 
 ## [step 09_2]: create descriptive tables (T4)
-  **input**: D3_study_population, D3_Vaccin_cohort
+  **input**: D3_study_population, D3_Vaccin_cohort, D3_study_population_cov_ALL
+
+  **output**: D4_descriptive_dataset_age_studystart, D4_descriptive_dataset_ageband_studystart, D4_descriptive_dataset_sex_studystart, D4_descriptive_dataset_covariate_studystart, D4_followup_fromstudystart, D4_descriptive_dataset_age_vax1, D4_descriptive_dataset_ageband_vax, D4_descriptive_dataset_sex_vaccination, D4_followup_from_vax, Density_plot_distance_doses, Histogram_distance_doses, D4_distance_doses
 
 ## [step 09_3]: create dashboard tables for doses and coverage (T4)
 
-  **input**: D3_vaxweeks, D3_Vaccin_cohort, D4_study_source_population
+  **input**: D3_vaxweeks, D3_Vaccin_cohort, D3_study_population, D3_study_population_cov_ALL, D4_IR_benefit_week_BC, D4_IR_benefit_fup_BC, D4_IR_benefit_week_RF, D4_IR_benefit_fup_RF, D4_IR_risk_week_BC, D4_IR_risk_fup_BC, D4_IR_risk_week_RF, D4_IR_risk_fup_RF
 
-  **output**: DOSES_BIRTHCOHORTS, COVERAGE_BIRTHCOHORTS, HTML_DOSES_BIRTHCOHORTS_description, HTML_COVERAGE_BIRTHCOHORTS_description
+  **parameters** : list_outcomes_observed
+
+  **output**: DOSES_BIRTHCOHORTS, COVERAGE_BIRTHCOHORTS, DOSES_RISKFACTORS, COVERAGE_RISKFACTORS, BENEFIT_BIRTHCOHORTS_CALENDARTIME, BENEFIT_BIRTHCOHORTS_TIMESINCEVACCINATION, BENEFIT_RISKFACTORS_CALENDARTIME, BENEFIT_RISKFACTORS_TIMESINCEVACCINATION, RISK_BIRTHCOHORTS_CALENDARTIME, RISK_BIRTHCOHORTS_TIMESINCEVACCINATION, RISK_RISKFACTORS_CALENDARTIME, RISK_RISKFACTORS_TIMESINCEVACCINATION
 
 # 10 CREATE HTML FILES THAT DESCRIBE DATASETS
 
