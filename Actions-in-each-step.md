@@ -200,7 +200,7 @@ In this step, components to identify occurrence of covid and of its level of sev
 
   **parameters**: this_datasource_has_subpopulations, subpopulations_non_empty
 
-  **output**:  D3_algorithm_covid
+  **output**:  D3_algorithm_covid, D3_outcomes_covid
 
 In this step, the components created in the previous step are combined to obtain levels of covid severity
 
@@ -217,51 +217,120 @@ In this step, the components created in the previous step are combined to obtain
 
 ## [step 07_1]: create person time for risks (T3)
 
-  **input**: D4_study_population, D3_events_ALL_OUTCOMES
+  **input**: D3_vaxweeks_including_not_vaccinated, D3_events_ALL_OUTCOMES
 
   **parameters** : this_datasource_has_subpopulations, subpopulations_non_empty, list_outcomes_observed
 
- **output**: D4_persontime_... 
+ **output**: D4_persontime_risk_week
 
 In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime/wiki) is used. The output contains persontime and counts of all outcomes, measured both as narrow and as broad.
 
-## [step 07_2]: create person time for benefit (T3)
+## [step 07_2]: create person time risks year (T3)
 
-  **input**: D4_study_population, D3_algorithm_covid
+  **input**: D3_vaxweeks_including_not_vaccinated, D3_events_ALL_OUTCOMES
 
   **parameters** : this_datasource_has_subpopulations, subpopulations_non_empty, list_outcomes_observed
 
- **output**: D4_persontime_... 
+ **output**: D4_persontime_risk_year
+
+In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime/wiki) is used. The output contains persontime and counts of all outcomes, measured both as narrow and as broad.
+
+## [step 07_3]: create person time for benefit (T3)
+
+  **input**: D3_vaxweeks_including_not_vaccinated, D3_outcomes_covid
+
+  **parameters** : this_datasource_has_subpopulations, subpopulations_non_empty, list_outcomes_observed_COVID
+
+ **output**: D4_persontime_benefit_week
 
 In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime/wiki) is used. The output contains persontime and counts of the levels of covid.
 
+## [step 07_4]: create person time benefits year (T3)
 
-# 08 ANALYSIS: DESCRIPTIVE TABLES AND DASHBOARD TABLES FOR DOSES, COVERAGE, RISK AND BENEFIT
+  **input**: D3_vaxweeks_including_not_vaccinated, D3_outcomes_covid
 
-## [step 08_1]: create D4_doses_weeks (T3)
+  **parameters** : this_datasource_has_subpopulations, subpopulations_non_empty, list_outcomes_observed_COVID
+
+ **output**: D4_persontime_benefit_year
+
+In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime/wiki) is used. The output contains persontime and counts of the levels of covid.
+
+## [step 07_5]: aggregate sex birth cohort (T3)
+
+  **input**: D4_persontime_risk_week, D4_persontime_benefit_week, D4_persontime_risk_year, D4_persontime_benefit_year
+
+ **output**: D4_persontime_risk_week_BC, D4_persontime_benefit_week_BC, D4_persontime_risk_year_BC, D4_persontime_benefit_year_BC
+
+Aggregating the data for birth_coohort and sex
+
+## [step 07_6]: aggregate sex risk factor (T3)
+
+  **input**: D4_persontime_risk_week, D4_persontime_benefit_week, D4_persontime_risk_year, D4_persontime_benefit_year
+
+ **output**: D4_persontime_risk_week_RF, D4_persontime_benefit_week_RF, D4_persontime_risk_year_RF, D4_persontime_benefit_year_RF
+
+Aggregating the data for risk_factors
+
+In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime/wiki) is used. The output contains persontime and counts of the levels of covid.
+
+# 08 CALCULATE THE INCIDENCE RATES
+
+## [step 08_1]: IR (T4)
+
+  **input**: D4_persontime_risk_week_BC, D4_persontime_benefit_week_BC, D4_persontime_risk_year_BC, D4_persontime_benefit_year_BC, D4_persontime_risk_week_RF, D4_persontime_benefit_week_RF, D4_persontime_risk_year_RF, D4_persontime_benefit_year_RF
+
+  **parameters** : list_outcomes_observed
+
+  **output**: D4_IR_benefit_week_BC, D4_IR_benefit_fup_BC, D4_IR_risk_week_BC, D4_IR_risk_fup_BC, D4_IR_benefit_week_RF, D4_IR_benefit_fup_RF, D4_IR_risk_week_RF, D4_IR_risk_fup_RF
+
+Calculate the incidence rates for birth cohorts and risk factors datasets for both risk and benefit
+
+
+# 09 ANALYSIS: DESCRIPTIVE TABLES AND DASHBOARD TABLES FOR DOSES, COVERAGE, RISK AND BENEFIT
+
+## [step 09_1]: create D4_doses_weeks (T3)
   **input**: D3_studyweeks
 
   **output**: D4_doses_weeks
 
-## [step 08_2]: create descriptive tables (T4)
+## [step 09_2]: create descriptive tables (T4)
   **input**: D3_study_population, D3_Vaccin_cohort
 
-## [step 08_3]: create dashboard tables for doses and coverage (T4)
+## [step 09_3]: create dashboard tables for doses and coverage (T4)
+
   **input**: D3_vaxweeks, D3_Vaccin_cohort, D4_study_source_population
 
   **output**: DOSES_BIRTHCOHORTS, COVERAGE_BIRTHCOHORTS, HTML_DOSES_BIRTHCOHORTS_description, HTML_COVERAGE_BIRTHCOHORTS_description
 
-# 09 ANALYSIS: DESCRIPTIVE TABLES AND DASHBOARD TABLES FOR DOSES, COVERAGE, RISK AND BENEFIT
+# 10 CREATE HTML FILES THAT DESCRIBE DATASETS
 
+## [step 10_1]: FlowChart description (T4)
 
+  **input**: Flowchart_doses
 
-  **output**: D4_descriptive_dataset_age_studystart, D4_descriptive_dataset_ageband_studystart, D4_descriptive_dataset_sex_studystart, D4_followup_fromstudystart, D4_descriptive_dataset_age_vax1, D4_descriptive_dataset_ageband_vax, D4_descriptive_dataset_sex_vaccination, D4_followup_from_vax, D4_distance_doses
+  **output**: HTML_Flowchart_doses_description
 
-## [step 09_2]: create dashboard tables for doses and coverage (T4)
-  **input**: D3_vaxweeks, D3_Vaccin_cohort, D4_study_source_population
+## [step 10_2]: Coverage description (T4)
 
-  **output**: DOSES_BIRTHCOHORTS, COVERAGE_BIRTHCOHORTS, HTML_DOSES_BIRTHCOHORTS_description, HTML_COVERAGE_BIRTHCOHORTS_description
+  **input**: COVERAGE_BIRTHCOHORTS
 
-## [step 09_3]: create dashboard tables for risk and benefit (T4)
+  **output**: HTML_COVERAGE_BIRTHCOHORTS_description
 
-# 9 QUALITY CHECKS: ...
+## [step 10_3]: Doses description (T4)
+
+  **input**: DOSES_BIRTHCOHORTS
+
+  **output**: HTML_DOSES_BIRTHCOHORTS_description
+
+## [step 10_4]: benefit description (T4)
+
+  **input**: BENEFIT_BIRTHCOHORTS_CALENDARTIME, BENEFIT_BIRTHCOHORTS_TIMESINCEVACCINATION
+
+  **output**: HTML_benefit_description
+
+# 11 ANALYSIS: DESCRIPTIVE TABLES AND DASHBOARD TABLES FOR DOSES, COVERAGE, RISK AND BENEFIT
+
+## [step 11]: create_dummy_tables (T4)
+  **input**: Flowchart_basic_exclusion_criteria, Flowchart_exclusion_criteria, D4_descriptive_dataset_ageband_studystart, D4_descriptive_dataset_age_studystart, D4_followup_fromstudystart, D4_descriptive_dataset_sex_studystart, D4_descriptive_dataset_covariate_studystart
+
+  **output**: Attrition diagram 1, Attrition diagram 2, Cohort characteristics at start of study (1-1-2020)
