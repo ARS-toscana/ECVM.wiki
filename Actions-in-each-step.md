@@ -48,6 +48,8 @@ Each dataset contains the records of the input tables that match the correspondi
 
  **output**: D3_concepts_QC_criteria
 
+Creation of quality check criteria for vaccine doses and recoding of missing manufacturer
+
 ## [step 02_2]: apply quality check criteria (T3)
 
 **input**: D3_concepts_QC_criteria, 
@@ -55,6 +57,8 @@ Each dataset contains the records of the input tables that match the correspondi
 **parameters** : concept_set_domains, study_years, thisdatasource
 
  **output**: Flowchart_QC_criteria, selected_doses
+
+Application of the vaccine doses QC criteria. Creation of final dataset for the dosses and flowchart including the number of doses excluded by criteria
 
 # 03 CREATE EXCLUSION CRITERIA
 
@@ -66,13 +70,17 @@ Each dataset contains the records of the input tables that match the correspondi
 
  **output**: D3_selection_criteria_doses
 
-## [step 03_2]: create exclusion criteria (T2)
+Creation of quality check criteria for D3_PERSONS, based on personal data and spells.
+
+## [step 03_2]: merge persons concept (T2)
 
   **input**: D3_selection_criteria_doses, D3_concepts_QC_criteria, output_spells_category
 
   **parameters** : study_end
 
  **output**: persons_doses
+
+Merge vaccine doses information with persons. (with exclusion criteria variables)
 
 # 04 APPLY EXCLUSION CRITERIA
 
@@ -107,7 +115,7 @@ In this step the function CreateFlowchart is used: the selection criteria are ap
 
   **output**: for each outcome <i>OUTCOME</i>,  D3_events_<i>OUTCOME</i>_ <i>TYPE</i> and D3_components_<i>OUTCOME</i> 
 
-In this step the function [MergeFilterAndCollapse](https://github.com/ARS-toscana/MergeFilterAndCollapse/wiki) is used. All outcomes occurred to the persons in the study population during the study period or during lookback are listed. Moreover, components are created for narrow and possible concept sets, for HOSP and PC meanings. Finally, datasource-tailored algorithms are implemented.
+In this step the function [MergeFilterAndCollapse](https://github.com/ARS-toscana/MergeFilterAndCollapse/wiki) is used. All outcomes that occurred to the persons in the study population during the study period or during lookback are listed. Moreover, components are created for narrow and possible concept sets, for HOSP and PC meanings. Finally, datasource-tailored algorithms are implemented.
 
 ## [step 05_2] : create secondary components (T2.2)
 
@@ -213,6 +221,8 @@ In this step, the components created in the previous step are combined to obtain
 
   **output**: D3_study_population, D3_Vaccin_cohort, D3_studyweeks, D3_vaxweeks, D3_vaxweeks_including_not_vaccinated
 
+Creation of all D3 datasets present in the SAP document.
+
 # 07 CREATE D4 RISK AND BENEFIT
 
 ## [step 07_1]: create person time for risks (T3)
@@ -271,17 +281,33 @@ Aggregating the data for birth_coohort and sex
 
 Aggregating the data for risk_factors
 
-In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime/wiki) is used. The output contains persontime and counts of the levels of covid.
+## [step 07_7]: create person time vax cohort (T3)
+  **input**: D3_events_ALL_OUTCOMES, D3_vaxweeks_vaccin_cohort
+
+  **parameters** : this_datasource_has_subpopulations, subpopulations_non_empty, list_outcomes_observed
+
+ **output**: D4_persontime_risk_month
+
+In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime/wiki) is used. The output contains monthly persontime and counts of the levels of covid for the vaccinated cohort.
+
+## [step 07_8]: aggregate monthly (T3)
+
+  **input**: D4_persontime_risk_month
+
+ **output**: D4_persontime_risk_month_RFBC
+
+Aggregating the monthly data for risk_factors and birth cohort.
+
 
 # 08 CALCULATE THE INCIDENCE RATES
 
 ## [step 08_1]: IR (T4)
 
-  **input**: D4_persontime_risk_week_BC, D4_persontime_benefit_week_BC, D4_persontime_risk_year_BC, D4_persontime_benefit_year_BC, D4_persontime_risk_week_RF, D4_persontime_benefit_week_RF, D4_persontime_risk_year_RF, D4_persontime_benefit_year_RF
+  **input**: D4_persontime_risk_week_BC, D4_persontime_benefit_week_BC, D4_persontime_risk_year_BC, D4_persontime_benefit_year_BC, D4_persontime_risk_week_RF, D4_persontime_benefit_week_RF, D4_persontime_risk_year_RF, D4_persontime_benefit_year_RF, D4_persontime_risk_month_RFBC
 
   **parameters** : list_outcomes_observed
 
-  **output**: D4_IR_benefit_week_BC, D4_IR_benefit_fup_BC, D4_IR_risk_week_BC, D4_IR_risk_fup_BC, D4_IR_benefit_week_RF, D4_IR_benefit_fup_RF, D4_IR_risk_week_RF, D4_IR_risk_fup_RF
+  **output**: D4_IR_benefit_week_BC, D4_IR_benefit_fup_BC, D4_IR_risk_week_BC, D4_IR_risk_fup_BC, D4_IR_benefit_week_RF, D4_IR_benefit_fup_RF, D4_IR_risk_week_RF, D4_IR_risk_fup_RF, D4_persontime_ALL_OUTCOMES
 
 Calculate the incidence rates for birth cohorts and risk factors datasets for both risk and benefit
 
@@ -291,12 +317,18 @@ Calculate the incidence rates for birth cohorts and risk factors datasets for bo
 ## [step 09_1]: create D4_doses_weeks (T3)
   **input**: D3_studyweeks
 
+  **parameters** : study_start, study_end
+
   **output**: D4_doses_weeks
+
+Creation of D4_doses_weeks dataset starting from D3_studyweeks
 
 ## [step 09_2]: create descriptive tables (T4)
   **input**: D3_study_population, D3_Vaccin_cohort, D3_study_population_cov_ALL
 
   **output**: D4_descriptive_dataset_age_studystart, D4_descriptive_dataset_ageband_studystart, D4_descriptive_dataset_sex_studystart, D4_descriptive_dataset_covariate_studystart, D4_followup_fromstudystart, D4_descriptive_dataset_age_vax1, D4_descriptive_dataset_ageband_vax, D4_descriptive_dataset_sex_vaccination, D4_followup_from_vax, Density_plot_distance_doses, Histogram_distance_doses, D4_distance_doses
+
+Create the remaining D4 datasets and tables described in the SAP.
 
 ## [step 09_3]: create dashboard tables for doses and coverage (T4)
 
@@ -305,6 +337,8 @@ Calculate the incidence rates for birth cohorts and risk factors datasets for bo
   **parameters** : list_outcomes_observed
 
   **output**: DOSES_BIRTHCOHORTS, COVERAGE_BIRTHCOHORTS, DOSES_RISKFACTORS, COVERAGE_RISKFACTORS, BENEFIT_BIRTHCOHORTS_CALENDARTIME, BENEFIT_BIRTHCOHORTS_TIMESINCEVACCINATION, BENEFIT_RISKFACTORS_CALENDARTIME, BENEFIT_RISKFACTORS_TIMESINCEVACCINATION, RISK_BIRTHCOHORTS_CALENDARTIME, RISK_BIRTHCOHORTS_TIMESINCEVACCINATION, RISK_RISKFACTORS_CALENDARTIME, RISK_RISKFACTORS_TIMESINCEVACCINATION
+
+Creation of all dashboard tables (excluding dummy tables)
 
 # 10 CREATE HTML FILES THAT DESCRIBE DATASETS
 
@@ -337,4 +371,6 @@ Calculate the incidence rates for birth cohorts and risk factors datasets for bo
 ## [step 11]: create_dummy_tables (T4)
   **input**: Flowchart_basic_exclusion_criteria, Flowchart_exclusion_criteria, D4_descriptive_dataset_ageband_studystart, D4_descriptive_dataset_age_studystart, D4_followup_fromstudystart, D4_descriptive_dataset_sex_studystart, D4_descriptive_dataset_covariate_studystart
 
-  **output**: Attrition diagram 1, Attrition diagram 2, Cohort characteristics at start of study (1-1-2020)
+  **output**: Attrition diagram 1, Attrition diagram 2, Cohort characteristics at start of study (1-1-2020), Cohort characteristics at first COVID-19 vaccination, Doses of COVID-19 vaccines and distance between first and second dose, Number of incident cases entire study period, Code counts for narrow definitions (for each event) separately, Incidence of AESI (narrow) per 100,000 PY by calendar month in 2020, Incidence of AESI (narrow) per 100,000 PY by age in 2020, Incidence of AESI (narrow) per 100,000 PY by age & sex in 2020, Incidence of AESI (narrow) per 100,000 PY by age & sex in 2020, Incidence of AESI (narrow) per 100,000 PY by month in 2021 (non-vaccinated), Incidence of AESI (narrow) per 100,000 PY by week since vaccination
+
+Creation of dummy tables present in SAP.
